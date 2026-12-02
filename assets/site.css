@@ -1471,3 +1471,21 @@ main:focus{outline:none}
 .cs-next:hover img{transform:translateY(-12px);opacity:.8}
 @media(max-width:900px){.cs-facts,.cs-cons{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-split{grid-template-columns:1fr;align-items:start}.cs-steps,.cs-out,.cs-fam,.cs-trio{grid-template-columns:1fr 1fr}.cs-steps li:nth-child(2)::after{display:none}}
 @media(max-width:560px){.cs-facts,.cs-cons,.cs-steps,.cs-out,.cs-fam,.cs-trio{grid-template-columns:1fr}.cs-steps li{min-height:0}.cs-steps li::after{display:none}.cs-next img{width:80%;opacity:.3}}
+
+/* ---------- case study v2 applied to existing pages (.v2) ---------- */
+.v2 .case-hero{padding-bottom:0}
+.v2 .cs-meta .exec{margin-top:clamp(32px,5vw,56px)}
+.v2 .cs-meta .tags{margin-top:var(--s-4)}
+.v2 .cover{margin-top:clamp(32px,5vw,56px);margin-bottom:0;border-radius:20px}
+.page-work .v2 .case-body{width:auto;max-width:none;margin:0 auto;padding:clamp(72px,10vw,140px) var(--pad) 0;background:none;border:0;border-radius:0;max-width:var(--maxw)}
+.page-work .v2 .case-body:hover{border-color:transparent}
+.v2 .case-body > h2::before{display:none}
+.v2 .case-body > h2{font-family:var(--display);font-weight:600;text-transform:none;font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.08;letter-spacing:-.03em;color:#fff}
+.v2 .case-body > h2 .n{display:none}
+.v2 .case-body .bodytext{font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.7;color:rgba(255,255,255,.72)}
+.v2 .case-body:nth-of-type(3n+2){position:relative}
+.v2 .case-body:nth-of-type(3n+2)::before{content:"";position:absolute;inset:clamp(36px,5vw,70px) 0 auto;border-top:1px solid rgba(255,255,255,.08)}
+.v2 .note{border-radius:12px}
+.v2 .cs-next{margin-top:clamp(80px,11vw,160px)}
+.v2 .case-hero .case-meta{display:none}
+.v2 .case-lede{margin-top:var(--s-4);font-size:clamp(1.15rem,1.8vw,1.5rem);line-height:1.45;color:rgba(255,255,255,.75);max-width:40ch}

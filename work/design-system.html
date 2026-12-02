@@ -45,16 +45,17 @@
 </nav>
 
 <main id="main" tabindex="-1">
-<article id="case-design-system" class="case ink">
-  <div class="wrap case-hero">
+<article id="case-design-system" class="case ink v2">
+  <div class="wrap case-hero cs-hero">
     <a class="back" href="/#work"><span class="ar" aria-hidden="true">←</span>&nbsp; All work</a>
-    <div class="case-eyebrow">
-      <span>02 / Design system, in-house at D24</span><span><b>2021 – now</b></span><span>Web, iOS, Android</span>
-    </div>
+    <p class="cs-eyebrow">02 / Design system, in-house at D24 · 2021 – now · Web, iOS, Android</p>
     <h1 class="case-title">Design System</h1>
-    <p class="case-sub">Scaling one design language across a multi-brand fintech ecosystem: three trading products and four white-label platforms, built from one core and re-themed per brand.</p>
-    <div class="tags"><span class="tag tag-pro">Professional</span><span class="tag tag-live">In production</span><span class="tag">Confidential details withheld</span></div>
+    <p class="cs-sub">Scaling one design language across a multi-brand fintech ecosystem: three trading products and four white-label platforms, built from one core and re-themed per brand.</p>
+  </div>
 
+  <div class="wrap"><figure class="cover"><picture><source type="image/webp" srcset="/img/27-design-system-cover-750.webp 750w, /img/27-design-system-cover.webp 1672w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/27-design-system-cover.jpg" alt="Design system foundations: Inter type scale, colour palette, spacing scale, buttons, controls, inputs, status chips and icon buttons" fetchpriority="high" decoding="async" width="1672" height="941"></picture></figure></div>
+
+  <div class="wrap cs-meta">
     <dl class="exec" aria-label="Executive summary">
       <div class="wide"><dt>Problem</dt><dd>Several trading products and brands, each with its own audience, rules and look, shipped by one engineering organisation, with white-label partners who needed to launch fast.</dd></div>
       <div class="wide"><dt>Approach</dt><dd>One shared core of components and patterns, with brand themes on top, and a developer handoff process so engineering builds from a single source of truth.</dd></div>
@@ -65,11 +66,12 @@
       <div class="wide"><dt>Scope</dt><dd>Tokens, components, patterns and the design-to-engineering handoff for BitDelta, BitDelta Pro, BitDelta India, DIFX, DoshFX, OFZA and Visiion</dd></div>
       <div class="wide"><dt>Verified deliverable</dt><dd>Five shipped platforms on one system; each white-label platform launched in two weeks or less</dd></div>
     </dl>
-
-    <div class="toc" role="navigation" aria-label="On this page"><span class="eyebrow">On this page</span><a href="#context">Context</a><a href="#problem">Problem</a><a href="#architecture">Architecture</a><a href="#themes">Brand themes</a><a href="#whitelabel">White-label</a><a href="#governance">Governance</a><a href="#code">Design to code</a><a href="#outcomes">Outcomes</a></div>
+    <div class="tags"><span class="tag tag-pro">Professional</span><span class="tag tag-live">In production</span><span class="tag">Confidential details withheld</span></div>
+    
   </div>
 
-  <div class="wrap"><figure class="cover"><picture><source type="image/webp" srcset="/img/27-design-system-cover-750.webp 750w, /img/27-design-system-cover.webp 1672w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/27-design-system-cover.jpg" alt="Design system foundations: Inter type scale, colour palette, spacing scale, buttons, controls, inputs, status chips and icon buttons" fetchpriority="high" decoding="async" width="1672" height="941"></picture></figure></div>
+  <nav class="cs-toc" aria-label="On this page"><div class="wrap"><a href="#context">Context</a><a href="#problem">Problem</a><a href="#architecture">Architecture</a><a href="#themes">Brand themes</a><a href="#whitelabel">White-label</a><a href="#governance">Governance</a><a href="#code">Design to code</a><a href="#outcomes">Outcomes</a></div></nav>
+
 
   <section class="wrap case-body" id="context" aria-labelledby="context-h">
     <h2 id="context-h">Context</h2>
@@ -175,10 +177,11 @@
     </div>
   </section>
 
-  <div class="case-nav" role="navigation" aria-label="More case studies">
-    <a href="/work/bitdelta"><div class="k">Prev</div><div class="n">BitDelta</div></a>
-    <a href="/work/brickbrief"><div class="k">Next</div><div class="n">BrickBrief</div></a>
-  </div>
+  <div class="wrap"><a class="cs-next" href="/work/brickbrief">
+    <span class="cs-k">Next case study</span>
+    <span class="cs-next-t">BrickBrief <span aria-hidden="true">→</span></span>
+    <img src="/img/29-brickbrief-cover.webp" alt="" loading="lazy" decoding="async">
+  </a></div>
 </article>
 </main>
 </body>
