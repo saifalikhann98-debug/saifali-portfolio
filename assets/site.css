@@ -1278,3 +1278,72 @@ main:focus{outline:none}
 .bc:hover .bc-media .mk-fan .mk-browser:nth-child(1){transform:rotate(-11deg) translateX(-5%)}
 .bc:hover .bc-media .mk-fan .mk-browser:nth-child(2){transform:translateY(-12%)}
 .bc:hover .bc-media .mk-fan .mk-browser:nth-child(3){transform:rotate(11deg) translateX(5%)}
+
+/* =====================================================================
+   CASE STUDIES: bento layout (matches Selected work on the home page)
+   ===================================================================== */
+.page-work{--card:#111;--card-line:rgba(250,250,247,.08);--card-r:18px}
+#case-bitdelta{--backdrop:radial-gradient(120% 90% at 50% 0%,#1D3A66 0%,#0E1B30 50%,#0B0B0C 95%)}
+#case-design-system{--backdrop:linear-gradient(160deg,#E9ECF4,#C9D2E6)}
+#case-brickbrief{--backdrop:linear-gradient(160deg,#F3E7D8,#E2CBB0)}
+#case-orfyx{--backdrop:linear-gradient(160deg,#E7E1F7,#C7BCEB)}
+#case-mizan{--backdrop:linear-gradient(160deg,#E6F2E8,#BFDCC6)}
+
+/* each chapter is a card */
+.page-work .case-body{width:calc(100% - 2 * var(--pad));max-width:calc(var(--maxw) - 2 * var(--pad));margin:0 auto 16px;
+  padding:clamp(24px,3.6vw,52px);background:var(--card);border:1px solid var(--card-line);border-radius:var(--card-r);
+  transition:border-color .4s}
+.page-work .case-body:hover{border-color:rgba(250,250,247,.22)}
+.page-work .case-body > h2{top:96px}
+
+/* executive summary: separate tiles */
+.page-work .exec{background:none;box-shadow:none;gap:10px;border-radius:0}
+.page-work .exec > div{background:var(--white);border:0 !important;border-radius:14px;padding:18px 20px;transition:transform .35s var(--ease),background .25s}
+.page-work .exec > div:hover{transform:translateY(-3px)}
+.page-work .exec > div.wide:first-child{background:var(--backdrop,var(--white))}
+#case-bitdelta .exec > div.wide:first-child dt,#case-bitdelta .exec > div.wide:first-child dd{color:var(--white)}
+
+/* screenshots: browser windows on the project backdrop */
+.page-work .wrap > figure.shot,.page-work .wrap > .themes > figure.shot,.page-work .ds-board > figure.shot{
+  margin:0 0 16px;padding:clamp(18px,4vw,56px) clamp(18px,4vw,56px) 0;background:var(--backdrop);border-radius:var(--card-r);
+  overflow:hidden;border:1px solid var(--card-line)}
+.page-work figure.shot img{border:0;border-top:20px solid #ECECEA;border-radius:10px 10px 0 0;
+  box-shadow:0 30px 60px -25px rgba(0,0,0,.55);transform:translateY(6px)}
+.page-work figure.shot:hover img{transform:translateY(-2px)}
+.page-work figure.shot figcaption{margin:0 calc(-1 * clamp(18px,4vw,56px));padding:16px clamp(18px,2.4vw,28px) 18px;background:var(--card);
+  color:var(--g-200);font-family:var(--body);font-size:.88rem;letter-spacing:0;line-height:1.5}
+.page-work .themes,.page-work .ds-board{gap:16px;margin-bottom:16px}
+.page-work .themes figure.shot,.page-work .ds-board figure.shot{margin:0;padding:clamp(14px,2vw,24px) clamp(14px,2vw,24px) 0}
+.page-work .themes figcaption,.page-work .ds-board figcaption{margin:0 calc(-1 * clamp(14px,2vw,24px)) !important}
+.page-work figure.phone.shot{padding:0;background:none;border:0}
+.page-work figure.phone.shot img{border-top:1px solid var(--g-800);border-radius:18px}
+
+/* BitDelta product family: tiles */
+.page-work .fam{background:none;border:0;gap:16px}
+.page-work .fam-i{border:1px solid var(--card-line);border-radius:var(--card-r);background:var(--card);transition:transform .4s var(--ease),border-color .4s}
+.page-work .fam-i:hover{transform:translateY(-4px);border-color:rgba(250,250,247,.25)}
+.page-work .fam-i li{border-radius:999px;padding:7px 11px}
+
+/* inner boxes get the same rounded language */
+.page-work .dec article,.page-work .split > div,.page-work .layers .ly,.page-work .states .s,.page-work .flow .step,.page-work .branch .b,
+.page-work .ia .sf,.page-work .note,.page-work .codeblock{border-radius:12px}
+.page-work .toc a{background:var(--card)}
+
+/* next / previous as cards with the round arrow */
+.page-work .case-nav{gap:16px;border:0;width:calc(100% - 2 * var(--pad));max-width:calc(var(--maxw) - 2 * var(--pad));margin:56px auto 64px}
+.page-work .case-nav a{position:relative;border:1px solid var(--card-line) !important;border-radius:var(--card-r);background:var(--card)}
+.page-work .case-nav a::after{content:"↗";position:absolute;top:22px;right:22px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid rgba(250,250,247,.5);transition:transform .4s var(--ease),background .3s,color .3s}
+.page-work .case-nav a:first-child::after{content:"↖";right:auto;left:22px}
+.page-work .case-nav a:first-child{text-align:right}
+.page-work .case-nav a:hover::after{background:var(--black);color:var(--white);border-color:var(--black);transform:rotate(45deg)}
+.page-work .case-nav a:first-child:hover::after{transform:rotate(-45deg)}
+
+@media(max-width:820px){.page-work .case-body{padding:22px}.page-work .case-nav{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.page-work figure.shot img,.page-work .exec > div,.page-work .fam-i{transform:none !important}}
+.page-work .case-body{--g-400:#9A9A9A;--g-600:#5A5A5A}
+.page-work .case-nav a:first-child{text-align:left}
+.page-work .case-nav a::after{top:50%;margin-top:-22px;left:22px;right:auto;content:"↗"}
+.page-work .case-nav a:first-child::after{left:auto;right:22px;content:"↖"}
+.page-work .case-nav a:last-child{padding-left:90px}
+.page-work .case-nav a:first-child{padding-right:90px}
