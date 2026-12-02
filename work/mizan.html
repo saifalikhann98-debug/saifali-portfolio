@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Mizan Case Study | Saifali Khan</title>
+<title>Mizan Case Study: Designing for Price Transparency and Data Trust | Saifali Khan</title>
 <meta name="description" content="Case study: Mizan, a crowdsourced fair-price checker for UAE services, with two data layers, a verdict engine and 214 bilingual guide pages. Designed and built by Saifali Khan." />
 <meta name="theme-color" content="#0A0A0A" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230A0A0A'/%3E%3Ctext x='50' y='54' font-family='Arial,Helvetica,sans-serif' font-size='46' font-weight='800' fill='%23FAFAF7' text-anchor='middle' dominant-baseline='middle'%3ESK%3C/text%3E%3C/svg%3E" />
 <!-- Open Graph / social sharing -->
-<meta property="og:type" content="website" />
+<meta property="og:type" content="article" />
 <meta property="og:url" content="https://saifalikhan.vercel.app/work/mizan" />
 <link rel="canonical" href="https://saifalikhan.vercel.app/work/mizan" />
 <meta property="og:site_name" content="Saifali Khan" />
@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://saifalikhan.vercel.app/img/09-mizan-services-checker-advertised-vs-paid.jpg" />
 <meta property="og:image:width" content="1500" />
 <meta property="og:image:height" content="772" />
-<meta property="og:locale" content="en_AE" />
+<meta property="og:locale" content="en_GB" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Mizan Case Study" />
 <meta name="twitter:description" content="Case study: Mizan, a crowdsourced fair-price checker for UAE services, with two data layers, a verdict engine and 214 bilingual guide pages. Designed and built by Saifali Khan." />
@@ -31,18 +31,26 @@
 </head>
 <body class="page-work">
 
-<a class="skip" href="#case-mizan">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav>
+<nav aria-label="Primary">
   <a class="brand" href="/">Saifali Khan</a>
-  <div class="nav-r"><span class="m">Dubai, GMT+4</span><a href="/#work">Work</a><a href="/#about">About</a><a href="/resume.pdf" download>CV</a><a href="/#contact">Contact</a></div>
+  <div class="nav-r">
+    <span class="m">Dubai, GMT+4</span>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
+      <a href="/#work">Work</a><a href="/#about">About</a><a href="/#approach">Approach</a><a href="/#contact">Contact</a><a href="/resume.pdf" download data-track="Resume download">Resume</a>
+      <a class="nav-cta" href="mailto:Saifalikhann98@gmail.com" data-track="Contact click">Get in touch</a>
+    </div>
+  </div>
 </nav>
 
+<main id="main" tabindex="-1">
 <article id="case-mizan" class="case ink" data-canvas data-canvas-auto=".case-title" data-canvas-delay="900">
   <div class="wrap case-hero">
-    <a class="back" href="/"><span class="ar">←</span>&nbsp; Back to all work</a>
+    <a class="back" href="/#work"><span class="ar" aria-hidden="true">←</span>&nbsp; All work</a>
     <div class="case-eyebrow reveal">
-      <span>01 / Built from scratch</span><span><b>2025-26</b></span><span>Design, Frontend</span>
+      <span>05 / Independent product</span><span><b>2025-26</b></span><span>Design, Frontend</span>
     </div>
     <h1 class="case-title" data-layer="text">Mizan</h1>
     <p class="case-lede reveal" data-layer="text">Know the fair price before you pay. See what UAE residents actually pay, laid over advertised list prices.</p>
@@ -53,20 +61,32 @@
       <div><div class="k">Coverage</div><div class="v">All 7 emirates</div></div>
       <div><div class="k">Status</div><div class="v">Live, UAE</div></div>
     </div>
+    <div class="tags"><span class="tag">Personal project</span><span class="tag tag-live">Live</span><span class="tag">Usage figures not claimed</span></div>
+    <dl class="exec" aria-label="Executive summary">
+      <div class="wide"><dt>Problem</dt><dd>Quoted prices for everyday UAE services often differ from what people actually pay, and residents have no reference point to judge a quote</dd></div>
+      <div class="wide"><dt>Approach</dt><dd>Two layers shown side by side (advertised list prices and community-reported paid prices) ending in a plain verdict: fair, steep or walk away</dd></div>
+      <div><dt>Role</dt><dd>Solo: concept, data model, design, frontend</dd></div>
+      <div><dt>Platform</dt><dd>Mobile-first web, English and Arabic</dd></div>
+      <div><dt>Coverage</dt><dd>48 services, rent, motor; all 7 emirates</dd></div>
+      <div><dt>Timeline</dt><dd>2025 – 26</dd></div>
+      <div class="wide"><dt>Hardest problem</dt><dd>Trust in community data: outliers, thin samples and saying "not enough data" instead of guessing</dd></div>
+      <div class="wide"><dt>Verified deliverable</dt><dd>Live product; 107 pages mirrored in Arabic (214 indexed URLs)</dd></div>
+    </dl>
+    <div class="toc" role="navigation" aria-label="On this page"><span class="eyebrow">On this page</span><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#decisions">Decisions</a><a href="#ia">Structure</a><a href="#flow">User flow</a><a href="#states">States</a><a href="#outcome">Outcome</a></div>
   </div>
 
   <div class="wrap">
     <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/09-mizan-services-checker-advertised-vs-paid-750.webp 750w, /img/09-mizan-services-checker-advertised-vs-paid.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/09-mizan-services-checker-advertised-vs-paid.jpg" alt="The Mizan price checker: pick a service and area, with the advertised range shown next to what residents actually paid" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The core flow. Pick a service and area, and the advertised range sits next to what residents paid. The verdict updates as you go.</figcaption></figure>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">The problem</h2>
+  <div class="wrap case-body reveal" id="problem">
+    <h2 data-layer="text" id="problem-h">The problem</h2>
     <div class="bodytext">
       <p>Across the UAE, the price you're quoted for everyday services (AC cleaning, a haircut, movers, a gym) often isn't what people actually pay. Markups and opaque pricing leave residents with no reference point, and no way to tell whether a quote is fair or steep.</p>
     </div>
   </div>
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">How it works</h2>
+  <div class="wrap case-body reveal" id="how">
+    <h2 data-layer="text" id="how-h">How it works</h2>
     <div class="bodytext">
       <p>Mizan (<em>ميزان</em>, "the scale") shows two layers side by side: the <em>market estimate</em> (advertised list prices harvested from the web) and the <em>paid range</em> (what residents report actually paying). Pick a service and your area, enter the price you were quoted, and it returns a verdict: <em>fair, steep, or walk away</em>.</p>
       <p>The paid layer is community-reported and anonymous, with outlier trimming so one odd price can't skew the result, and it sharpens with every report. Free to use, no paid placements, across all seven emirates.</p>
@@ -79,8 +99,8 @@
     <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/12-mizan-services-dark-mode-750.webp 750w, /img/12-mizan-services-dark-mode.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/12-mizan-services-dark-mode.jpg" alt="Mizan in dark mode, where the residents-paid range stays locked until you add a price" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>Dark mode, plus the reveal mechanic: residents-paid stays locked until you add a price of your own.</figcaption></figure>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">Design decisions</h2>
+  <div class="wrap case-body reveal" id="decisions">
+    <h2 data-layer="text" id="decisions-h">Design decisions</h2>
     <div class="bodytext">
       <p><em>Two layers, never blended.</em> The obvious version averaged advertised and paid prices into one number. I rejected it, because the gap between what's advertised and what residents actually pay <em>is</em> the product. Collapsing it hides the exact markup story people come to see.</p>
       <p><em>A verdict, not a dataset.</em> Early screens showed the raw price ranges and stopped. That pushes the judgment back onto the user, which is the very work Mizan exists to remove. So every check ends in plain language: <em>fair, steep, or walk away</em>.</p>
@@ -88,8 +108,8 @@
     </div>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">Information architecture</h2>
+  <div class="wrap case-body reveal" id="ia">
+    <h2 data-layer="text" id="ia-h">Information architecture</h2>
     <div class="bodytext">
       <p>One checker at the root, then a wide SEO surface underneath: <em>107 pages</em> across three verticals, each one its own guide so a search for "AC cleaning price Dubai" lands directly on the answer. Every page is mirrored 1:1 in Arabic, which doubles it to 214 indexed URLs.</p>
       <div class="ux" data-layer>
@@ -119,8 +139,8 @@
     </div>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">User flow</h2>
+  <div class="wrap case-body reveal" id="flow">
+    <h2 data-layer="text" id="flow-h">User flow</h2>
     <div class="bodytext">
       <p>Three inputs to a verdict. The whole point is that it ends in a <em>judgement</em>, not a chart. A second loop feeds the paid layer: anyone who just checked a price is the best-placed person to report one.</p>
       <div class="ux" data-layer>
@@ -148,8 +168,8 @@
     </div>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">States &amp; edge cases</h2>
+  <div class="wrap case-body reveal" id="states">
+    <h2 data-layer="text" id="states-h">States &amp; edge cases</h2>
     <div class="bodytext">
       <p>A price tool is only trusted if it admits what it doesn't know. The hardest state isn't a steep quote. It's <em>thin data</em>, where saying nothing beats guessing.</p>
       <div class="ux" data-layer>
@@ -165,23 +185,19 @@
     </div>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">Outcome</h2>
+  <div class="wrap case-body reveal" id="outcome">
+    <h2 data-layer="text" id="outcome-h">Outcome</h2>
     <div class="bodytext">
-      <p><em>Shipped.</em> The whole loop (the concept, the two-layer data model, the full interface) is built and live as a product residents check before they pay, including an Arabic version.</p>
-      <!-- TODO(saif): Status, launch month + current stage. Uncomment to render:
-      <p><em>Status.</em> Launched MONTH YEAR, STAGE.</p>
-      -->
-      <!-- TODO(saif): Measuring: the one metric that decides whether Mizan works. Uncomment to render:
-      <p><em>Measuring.</em> METRIC.</p>
-      -->
+      <p><em>Shipped.</em> The whole loop (the concept, the two-layer data model, the full interface) is built and live, including an Arabic version.</p>
+      <p><em>Not claimed.</em> Visitor numbers, report volumes or accuracy rates. The paid layer depends on community reports, so its coverage varies by service and area, and the interface says so.</p>
     </div>
   </div>
 
-  <div class="case-nav">
+  <div class="case-nav" role="navigation" aria-label="More case studies">
+    <a href="/work/orfyx"><div class="k">Prev</div><div class="n">Orfyx</div></a>
     <a href="/"><div class="k">Index</div><div class="n">All work</div></a>
-    <a href="/work/orfyx"><div class="k">Next</div><div class="n">Orfyx</div></a>
   </div>
 </article>
+</main>
 </body>
 </html>

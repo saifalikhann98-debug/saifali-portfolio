@@ -8,10 +8,10 @@ Plain static site — hand-written HTML, CSS and JS. No build step, no dependenc
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | Home — intro (text + portrait, skills strip), the approach, at a glance (card grid), selected work, experience, contact |
+| `index.html` | Home: hero, scope at a glance, selected work (3 flagship + 2 secondary), what I bring, principles, experience and leadership, about, contact |
 | `work/*.html` | Case studies, served at `/work/<name>` (`cleanUrls` in `vercel.json`) |
 | `orfyx-design-system.html` | ORFYX design system & UI kit, linked from the Orfyx case study |
-| `assets/site.css` | The one stylesheet every page shares |
+| `assets/site.css` | The one stylesheet every page shares (v2 semantic tokens at the end, see `DESIGN_SYSTEM.md`) |
 | `assets/site.js` | Shared behaviour: scroll reveal, interactions, view transitions |
 | `img/` | Screenshots and portrait — each `NAME.jpg` has `NAME.webp` + a half-size WebP |
 | `404.html` | Not-found page (Vercel serves it automatically) |
@@ -19,7 +19,9 @@ Plain static site — hand-written HTML, CSS and JS. No build step, no dependenc
 | `resume.pdf` | Résumé, generated from `cv/cv.html` (see `cv/README.md`) |
 | `tools/webp.py` | Makes the WebP copies for new images |
 
-`.vercelignore` keeps repo-only files (`README.md`, `cv/`, `tools/`) out of the deployment.
+`.vercelignore` keeps repo-only files (all `*.md`, `cv/`, `tools/`) out of the deployment.
+
+Internal docs: `PORTFOLIO_AUDIT.md`, `CONTENT_NEEDED.md`, `CONTENT_VERIFICATION.md`, `DESIGN_SYSTEM.md`, `ACCESSIBILITY_REPORT.md`, `CHANGELOG.md`, `FINAL_REVIEW.md`.
 
 ## Local preview
 
@@ -30,14 +32,13 @@ npx serve .          # honours cleanUrls, so /work/mizan works
 
 ## Adding a case study
 
-1. Copy `work/brickbrief.html` to `work/<name>.html` and replace the content.
+1. Copy `work/design-system.html` (the cleanest template) to `work/<name>.html` and replace the content.
    Keep the `<head>` links to `/assets/site.css` and `/assets/site.js`.
 2. Screenshots: export at 1500px wide as `img/NN-<name>-<what>.jpg`, then
    `python3 tools/webp.py img/NN-*.jpg` and wrap the `<img>` in the same
    `<picture>` markup the other case studies use.
-3. Add a row to the work list in `index.html`. Give its `.wrow` a
-   `data-peek="/img/...-750.webp"` for the hover preview, and add the
-   `.wthumb` picture for touch screens (copy an existing row).
+3. Add a card to `index.html` (`.fcard` for flagship work, `.pc` for secondary)
+   with role, problem, platform and a status tag.
 4. Add the URL to `sitemap.xml` and fix the prev/next links in `.case-nav`.
 
 ## Deploy
