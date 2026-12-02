@@ -1370,3 +1370,9 @@ main:focus{outline:none}
 .pgrid h3{font-family:var(--display);font-weight:600;font-size:clamp(1.2rem,1.6vw,1.45rem);letter-spacing:-.015em;line-height:1.25;max-width:22ch}
 .pgrid p{font-size:var(--fs-small);line-height:1.6;color:var(--text-muted);margin-top:auto}
 @media(max-width:700px){.pgrid{grid-template-columns:1fr}}
+
+/* executive summary: dark tiles on every case study */
+.page-work .exec > div,.page-work .exec > div.wide:first-child{background:#141414 !important;border:1px solid rgba(255,255,255,.1) !important;transform:none !important;transition:border-color .25s,background .25s}
+.page-work .exec > div:hover{transform:none !important;background:#1b1b1b !important;border-color:rgba(255,255,255,.22) !important}
+.page-work .exec dt{color:rgba(255,255,255,.5) !important}
+.page-work .exec dd{color:rgba(255,255,255,.92) !important}
