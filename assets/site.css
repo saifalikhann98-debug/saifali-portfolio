@@ -1347,3 +1347,15 @@ main:focus{outline:none}
 .page-work .case-nav a:first-child::after{left:auto;right:22px;content:"↖"}
 .page-work .case-nav a:last-child{padding-left:90px}
 .page-work .case-nav a:first-child{padding-right:90px}
+
+/* case-study covers (supplied product shots) */
+.cover{margin:0 0 16px;border-radius:var(--card-r,18px);overflow:hidden;border:1px solid rgba(250,250,247,.08);background:#111}
+.cover img{width:100%;height:auto;max-height:78vh;object-fit:cover;object-position:50% 45%;transition:transform 1.2s var(--ease)}
+.cover:hover img{transform:scale(1.02)}
+/* homepage cards that use a cover image instead of a framed mockup */
+.bc-media.bc-cover{display:block;padding:0}
+.bc-media.bc-cover img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;transition:transform 1s var(--ease)}
+.bc:hover .bc-media.bc-cover img{transform:scale(1.04)}
+.bc-media.bc-cover::after{height:22%}
+.bc-ds .bc-media.bc-cover img{object-position:50% 40%}
+@media(prefers-reduced-motion:reduce){.cover:hover img,.bc:hover .bc-media.bc-cover img{transform:none}}
