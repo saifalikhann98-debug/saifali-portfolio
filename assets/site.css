@@ -1530,3 +1530,13 @@ div.cs-shots.wrap{margin-top:clamp(72px,10vw,140px)}
   .cs-next img{position:static;width:100%;opacity:.9;transform:none !important}
   .cs-next-t{font-size:2.4rem}
 }
+
+/* home phone fixes: experience stats and contact buttons */
+@media(max-width:640px){
+  .xp-stats{gap:12px}
+  .xp-stats dt{font-size:.58rem;letter-spacing:.05em;line-height:1.35}
+  .clinks{display:grid !important;grid-template-columns:1fr 1fr;gap:10px}
+  .clinks .clink{width:100%;margin:0 !important;justify-content:center;text-align:center;font-size:.78rem}
+  .clinks .clink:first-child,.clinks .clink:last-child{grid-column:1/-1}
+  .clinks .clink{white-space:nowrap;padding-inline:10px !important}
+}
