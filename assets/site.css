@@ -1376,3 +1376,4 @@ main:focus{outline:none}
 .page-work .exec > div:hover{transform:none !important;background:#1b1b1b !important;border-color:rgba(255,255,255,.22) !important}
 .page-work .exec dt{color:rgba(255,255,255,.5) !important}
 .page-work .exec dd{color:rgba(255,255,255,.92) !important}
+.bc-bd .bc-media.bc-cover img{object-position:50% 15%}
