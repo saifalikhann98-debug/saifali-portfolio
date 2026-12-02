@@ -46,65 +46,51 @@
 </nav>
 
 <main id="main" tabindex="-1">
-<article id="case-orfyx" class="case ink v2" data-canvas data-canvas-auto=".case-title" data-canvas-delay="900">
-  <div class="wrap case-hero cs-hero">
+<article id="case-orfyx" class="case ink" data-canvas data-canvas-auto=".case-title" data-canvas-delay="900">
+
+  <header class="wrap cs-hero">
     <a class="back" href="/#work"><span class="ar" aria-hidden="true">←</span>&nbsp; All work</a>
-    <p class="cs-eyebrow">04 / Independent product · 2025-26 · Product, Mobile, Frontend</p>
+    <p class="cs-eyebrow">04 · Independent product · 2025 – 26</p>
     <h1 class="case-title" data-layer="text">Orfyx</h1>
-    <p class="case-lede reveal" data-layer="text">A premium fitness-pass platform. Find a verified gym, get a QR pass, and walk straight in. No contracts.</p>
-    <div class="reveal" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:26px">
-      <a class="livelink" href="https://www.orfyx.com/" target="_blank" rel="noopener" style="margin-top:0"><span class="dot"></span>Visit live site: orfyx.com</a>
-      <a class="livelink" href="/orfyx-design-system" style="margin-top:0">Design system &amp; UI kit →</a>
-    </div>
-    <div class="case-meta reveal" data-layer>
-      <div><div class="k">Role</div><div class="v">Solo: design & build</div></div>
-      <div><div class="k">Type</div><div class="v">Consumer, Web & app</div></div>
-      <div><div class="k">Markets</div><div class="v">UAE & India</div></div>
-      <div><div class="k">Status</div><div class="v">Live</div></div>
-    </div>
-  </div>
+    <p class="cs-sub">A premium fitness-pass platform. Find a verified gym, get a QR pass, and walk straight in. No contracts.</p>
+  </header>
 
-  <div class="wrap"><figure class="cover"><picture><source type="image/webp" srcset="/img/31-orfyx-cover-750.webp 750w, /img/31-orfyx-cover.webp 1448w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/31-orfyx-cover.jpg" alt="Orfyx homepage on a studio display: The fitness pass that just works, with an active gym pass and QR code" fetchpriority="high" decoding="async" width="1448" height="1086"></picture></figure></div>
+  <div class="wrap"><figure class="cs-cover"><picture><source type="image/webp" srcset="/img/31-orfyx-cover-750.webp 750w, /img/31-orfyx-cover.webp 1448w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/31-orfyx-cover.jpg" alt="Orfyx homepage on a studio display: The fitness pass that just works, with an active gym pass and QR code" fetchpriority="high" decoding="async" width="1448" height="1086"></picture></figure></div>
 
-  <div class="wrap cs-meta">
-    <dl class="exec" aria-label="Executive summary">
-      <div class="wide"><dt>Problem</dt><dd>Joining a gym means tours, sales pitches and lock-in contracts; for people who move between cities or want flexibility, the membership model itself is the friction</dd></div>
-      <div class="wide"><dt>Approach</dt><dd>A pass requested in seconds and held as a QR code, at ID-verified gyms, with owner tools small enough to run one-handed at reception</dd></div>
-      <div><dt>Users</dt><dd>Members, gym owners and front-desk staff, plus platform admin</dd></div>
+  <div class="wrap">
+    <dl class="cs-facts" aria-label="Summary">
       <div><dt>Role</dt><dd>Solo: product, design and build</dd></div>
+      <div><dt>Users</dt><dd>Members, gym owners, front-desk staff, admin</dd></div>
       <div><dt>Platforms</dt><dd>Member app, owner app (iOS, Android), web</dd></div>
-      <div><dt>Timeline</dt><dd>2025 – 26</dd></div>
-      <div class="wide"><dt>Hardest problem</dt><dd>The QR pass at the door: weak signal, queues, cash payments and wrong venues, designed on both sides</dd></div>
-      <div class="wide"><dt>Verified deliverable</dt><dd>Live product with member app, owner tools and documented design system; 80+ screens</dd></div>
+      <div><dt>Shipped</dt><dd>Live in the UAE and India · 80+ screens</dd></div>
     </dl>
-    <div class="tags"><span class="tag">Personal project</span><span class="tag tag-live">Live</span><span class="tag">Usage figures not claimed</span></div>
-    
+    <p class="cs-links"><a href="https://www.orfyx.com/" target="_blank" rel="noopener">orfyx.com ↗</a><a href="/orfyx-design-system">Design system &amp; UI kit →</a></p>
   </div>
 
   <nav class="cs-toc" aria-label="On this page"><div class="wrap"><a href="#problem">Problem</a><a href="#approach">Approach</a><a href="#states">States</a><a href="#decisions">Decisions</a><a href="#ia">Structure</a><a href="#flow">User flow</a><a href="#build">Outcome</a></div></nav>
 
-
-  <div class="wrap">
-    <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/05-orfyx-home-find-a-verified-gym-request-a-pas-750.webp 750w, /img/05-orfyx-home-find-a-verified-gym-request-a-pas.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/05-orfyx-home-find-a-verified-gym-request-a-pas.jpg" alt="Orfyx home: find a verified gym, request a pass, and an active pass with QR entry" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Find a verified gym, request a pass, and walk in with a single QR scan.</figcaption></figure>
-  </div>
-
-  <div class="wrap case-body reveal" id="problem">
-    <h2 data-layer="text" id="problem-h">The problem</h2>
-    <div class="bodytext"><p>Getting into a gym is heavier than it should be: tours, sales pitches, contracts, lock-ins. For anyone who moves between cities, or just wants to train without committing for a year, the membership model itself is the friction.</p></div>
-  </div>
-  <div class="wrap case-body reveal" id="approach">
-    <h2 data-layer="text" id="approach-h">The approach</h2>
-    <div class="bodytext">
-      <p>Orfyx turns it into a pass you request in seconds. Every gym is <em>ID-verified</em> before it goes live; you pick an activity and area, choose a pass (day, week or monthly) and walk in with a <em>single QR scan</em>. No paperwork, no lock-in, switch gyms mid-month.</p>
-      <p>On the other side, owners list a gym in about twenty minutes and verify entries with a one-handed scanner at reception. They get discovery and access without replacing their POS.</p>
+  <section class="cs-statement" id="problem" aria-labelledby="problem-h">
+    <div class="wrap">
+      <p class="cs-k">The problem</p>
+      <h2 id="problem-h">Tours, sales pitches, year-long contracts. <span>The membership model is the friction.</span></h2>
+      <ul class="cs-cons cs-cons-3">
+        <li><b>Heavy to join</b>Getting into a gym takes a tour, a pitch and a contract before a single workout.</li>
+        <li><b>Locked in</b>Anyone who moves between cities pays for a gym they can't use.</li>
+        <li><b>No flexibility</b>Training without committing for a year isn't an option most gyms offer.</li>
+      </ul>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap case-body reveal" id="states">
-    <h2 data-layer="text" id="states-h">States &amp; edge cases</h2>
-    <div class="bodytext">
-      <p>The QR is the moment of truth: a doorway, often with weak signal, sometimes with a queue behind you. So every way it can fail was designed at <em>full fidelity</em>, on both sides of the door, each with one-tap recovery.</p>
-      <div class="ux" data-layer>
+  <section class="wrap cs-sec" id="approach" aria-labelledby="approach-h">
+    <div class="cs-split"><div><p class="cs-k">The approach</p><h2 id="approach-h">A pass you request in seconds.</h2></div>
+    <p class="cs-lede">Every gym is ID-verified before it goes live. Pick an activity and area, choose a day, week or monthly pass, and walk in with a single QR scan. Owners list a gym in about twenty minutes and verify entries one-handed at reception, without replacing their POS.</p></div>
+    <div class="cs-shots cs-shots-1"><figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/05-orfyx-home-find-a-verified-gym-request-a-pas-750.webp 750w, /img/05-orfyx-home-find-a-verified-gym-request-a-pas.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/05-orfyx-home-find-a-verified-gym-request-a-pas.jpg" alt="Orfyx home: find a verified gym, request a pass, and an active pass with QR entry" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Find a verified gym, request a pass, and walk in with a single QR scan.</figcaption></figure></div>
+  </section>
+
+  <section class="wrap cs-sec" id="states" aria-labelledby="states-h">
+    <div class="cs-split"><div><p class="cs-k">States &amp; edge cases</p><h2 id="states-h">The QR is the moment of truth.</h2></div>
+    <p class="cs-lede">A doorway, often with weak signal, sometimes with a queue behind you. So every way it can fail was designed at full fidelity, on both sides of the door, each with one-tap recovery.</p></div>
+    <div class="cs-body"><div class="ux" data-layer>
         <div class="ux-cap">QR pass: four states, both sides of the door</div>
         <div class="states">
           <div class="s"><span class="t"><span class="dot" style="background:#E5FF3D"></span>Active</span><span class="d">Live countdown; 5-minute token auto-refreshes before expiry.</span></div>
@@ -125,29 +111,24 @@
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
+  <div class="wrap cs-shots cs-shots-3"><figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/06-orfyx-explore-search-verified-gyms-by-activi-750.webp 750w, /img/06-orfyx-explore-search-verified-gyms-by-activi.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/06-orfyx-explore-search-verified-gyms-by-activi.jpg" alt="Orfyx explore: search verified gyms by activity and area with a map" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Discovery: search verified gyms by activity and area. No fake listings.</figcaption></figure><figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/07-orfyx-gym-detail-pulse-athletic-club-gallery-750.webp 750w, /img/07-orfyx-gym-detail-pulse-athletic-club-gallery.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/07-orfyx-gym-detail-pulse-athletic-club-gallery.jpg" alt="Orfyx gym detail: Pulse Athletic Club gallery, amenities and pass options" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Each gym verified and photographed, with day, week and monthly passes.</figcaption></figure><figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/08-orfyx-checkout-reserve-a-pass-settle-at-the--750.webp 750w, /img/08-orfyx-checkout-reserve-a-pass-settle-at-the-.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/08-orfyx-checkout-reserve-a-pass-settle-at-the-.jpg" alt="Orfyx checkout: reserve a pass, settle at the gym, pass activates on validation" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Reserve in seconds, settle at the gym, pass activates on owner validation.</figcaption></figure></div>
 
-  <div class="wrap">
-    <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/06-orfyx-explore-search-verified-gyms-by-activi-750.webp 750w, /img/06-orfyx-explore-search-verified-gyms-by-activi.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/06-orfyx-explore-search-verified-gyms-by-activi.jpg" alt="Orfyx explore: search verified gyms by activity and area with a map" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Discovery: search verified gyms by activity and area. No fake listings.</figcaption></figure>
-    <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/07-orfyx-gym-detail-pulse-athletic-club-gallery-750.webp 750w, /img/07-orfyx-gym-detail-pulse-athletic-club-gallery.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/07-orfyx-gym-detail-pulse-athletic-club-gallery.jpg" alt="Orfyx gym detail: Pulse Athletic Club gallery, amenities and pass options" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Each gym verified and photographed, with day, week and monthly passes.</figcaption></figure>
-    <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/08-orfyx-checkout-reserve-a-pass-settle-at-the--750.webp 750w, /img/08-orfyx-checkout-reserve-a-pass-settle-at-the-.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/08-orfyx-checkout-reserve-a-pass-settle-at-the-.jpg" alt="Orfyx checkout: reserve a pass, settle at the gym, pass activates on validation" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Reserve in seconds, settle at the gym, pass activates on owner validation.</figcaption></figure>
-  </div>
-
-  <div class="wrap case-body reveal" id="decisions">
-    <h2 data-layer="text" id="decisions-h">Design decisions</h2>
-    <div class="bodytext">
-      <p><em>Verification before volume.</em> Every gym is ID-verified before it goes live instead of open self-serve listings. Slower to grow, but one fake listing breaks the "walk straight in" promise, and the promise is the product.</p>
-      <p><em>The pass is the product.</em> No accounts modelled on memberships. Just a pass you request in seconds, held as a QR that's offline-cached and wallet-ready, because the moment of truth is a doorway with weak signal.</p>
-      <p><em>Don't replace the POS.</em> Owner tools stay deliberately small: list in about twenty minutes, validate entries with a one-handed scanner at reception. Asking gyms to swap their systems would have killed adoption before it started.</p>
+  <section class="wrap cs-sec" id="decisions" aria-labelledby="decisions-h">
+    <div class="cs-split"><div><p class="cs-k">Design decisions</p><h2 id="decisions-h">Three calls that protect the promise.</h2></div>
+    <p class="cs-lede">"Walk straight in" only works if every part of the product keeps it true.</p></div>
+    <div class="cs-out cs-dec">
+      <div><b>Verification before volume</b><span>Every gym is ID-verified before it goes live. Slower to grow, but one fake listing breaks the promise, and the promise is the product.</span></div>
+      <div><b>The pass is the product</b><span>No accounts modelled on memberships: a pass held as a QR, offline-cached and wallet-ready, because the door has weak signal.</span></div>
+      <div><b>Don't replace the POS</b><span>Owner tools stay small: list in twenty minutes, scan one-handed. Asking gyms to swap systems would kill adoption.</span></div>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap case-body reveal" id="ia">
-    <h2 data-layer="text" id="ia-h">Information architecture</h2>
-    <div class="bodytext">
-      <p>A two-sided product, so the IA splits by audience before it splits by feature: <em>80+ screens</em> across two apps and the web. Members get browsing depth; owners get a shallow tree they can operate one-handed at a busy front desk.</p>
-      <div class="ux" data-layer>
+  <section class="wrap cs-sec" id="ia" aria-labelledby="ia-h">
+    <div class="cs-split"><div><p class="cs-k">Information architecture</p><h2 id="ia-h">Split by audience first, then by feature.</h2></div>
+    <p class="cs-lede">80+ screens across two apps and the web. Members get browsing depth; owners get a shallow tree they can operate one-handed at a busy front desk.</p></div>
+    <div class="cs-body"><div class="ux" data-layer>
         <div class="ux-cap">Product structure: member app, owner app, web</div>
         <div class="ia">
           <div class="sf">
@@ -171,13 +152,12 @@
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap case-body reveal" id="flow">
-    <h2 data-layer="text" id="flow-h">User flow</h2>
-    <div class="bodytext">
-      <p>Everything serves one loop: <em>discover → buy → enter</em>. The fork is payment: cash is a designed path, not a fallback, so a pass can sit pending until an owner validates it in person.</p>
-      <div class="ux" data-layer>
+  <section class="wrap cs-sec" id="flow" aria-labelledby="flow-h">
+    <div class="cs-split"><div><p class="cs-k">User flow</p><h2 id="flow-h">Discover, buy, enter.</h2></div>
+    <p class="cs-lede">Everything serves one loop. The fork is payment: cash is a designed path, not a fallback, so a pass can sit pending until an owner validates it in person.</p></div>
+    <div class="cs-body"><div class="ux" data-layer>
         <div class="ux-cap">Member: buy &amp; enter</div>
         <div class="flow">
           <div class="step"><span class="k">01</span><span class="t">Discover</span><span class="d">Photo-led feed, or explore by list and map.</span></div>
@@ -208,18 +188,17 @@
         </div>
       </div>
     </div>
-  </div>
-  <div class="wrap case-body reveal" id="build">
-    <h2 data-layer="text" id="build-h">Outcome</h2>
-    <div class="bodytext">
-      <p><em>Shipped.</em> Designed and built end to end (the consumer flow, the owner tools and the digital pass) with native iOS and Android, offline-cached passes and wallet support. Built across Dubai and Bengaluru, live in the UAE and India.</p>
-      <p><em>Not claimed.</em> Numbers of gyms, members, passes sold or payment volumes. They will be added once they are meaningful and verifiable.</p>
-    </div>
-  </div>
+  </section>
 
-  <div class="wrap reveal" style="padding-bottom:clamp(18px,3vw,32px)">
-    <a class="livelink" href="/orfyx-design-system" style="margin-top:0">Explore the design system &amp; UI kit →</a>
-  </div>
+  <section class="wrap cs-sec" id="build" aria-labelledby="build-h">
+    <p class="cs-k">Outcome</p><h2 id="build-h" class="cs-h">What shipped.</h2>
+    <div class="cs-out">
+      <div><b>80+</b><span>screens across the member app, owner app and web, designed and built end to end</span></div>
+      <div><b>2</b><span>markets live: the UAE and India, with Stripe and Razorpay</span></div>
+      <div><b>Offline</b><span>passes cached on device with wallet support, so the QR opens the door with no signal</span></div>
+    </div>
+    <p class="cs-note">What I can share: numbers of gyms, members, passes sold or payment volumes aren't claimed. They'll be added once they're meaningful and verifiable.</p>
+  </section>
 
   <div class="wrap"><a class="cs-next" href="/work/mizan">
     <span class="cs-k">Next case study</span>

@@ -46,89 +46,67 @@
 </nav>
 
 <main id="main" tabindex="-1">
-<article id="case-brickbrief" class="case ink v2" data-canvas data-canvas-auto=".case-title" data-canvas-delay="900">
+<article id="case-brickbrief" class="case ink" data-canvas data-canvas-auto=".case-title" data-canvas-delay="900">
 
-  <div class="wrap case-hero cs-hero">
+  <header class="wrap cs-hero">
     <a class="back" href="/#work"><span class="ar" aria-hidden="true">←</span>&nbsp; All work</a>
-    <p class="cs-eyebrow">03 / Independent product · 2026 · Product, Data, Web</p>
+    <p class="cs-eyebrow">03 · Independent product · 2026</p>
     <h1 class="case-title" data-layer="text">BrickBrief</h1>
-    <p class="cs-sub">Turning complex Dubai property data into workflows real estate agents can put their name to: from open government data, to a branded market report, to the daily follow-ups around it.</p>
-    <a class="livelink" href="https://brickbrief.net" target="_blank" rel="noopener" data-track="External project visit"><span class="dot"></span>Visit live site: brickbrief.net</a>
-  </div>
+    <p class="cs-sub">Turning Dubai property data into reports and follow-ups real estate agents can put their name to.</p>
+  </header>
 
-  <div class="wrap"><figure class="cover"><picture><source type="image/webp" srcset="/img/29-brickbrief-cover-750.webp 750w, /img/29-brickbrief-cover.webp 1448w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/29-brickbrief-cover.jpg" alt="BrickBrief homepage on a desktop monitor: Run your whole Dubai business on official data" fetchpriority="high" decoding="async" width="1448" height="1086"></picture></figure></div>
+  <div class="wrap"><figure class="cs-cover"><picture><source type="image/webp" srcset="/img/29-brickbrief-cover-750.webp 750w, /img/29-brickbrief-cover.webp 1448w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/29-brickbrief-cover.jpg" alt="BrickBrief homepage on a desktop monitor: Run your whole Dubai business on official data" fetchpriority="high" decoding="async" width="1448" height="1086"></picture></figure></div>
 
-  <div class="wrap cs-meta">
-    <dl class="exec" aria-label="Executive summary">
-      <div class="wide"><dt>Product</dt><dd>Market reports, a client book and daily follow-up tools for Dubai real estate agents, built on Dubai Land Department open data</dd></div>
-      <div class="wide"><dt>Problem</dt><dd>When a client asks "is this a fair price?", agents answer with an unbranded portal screenshot that makes them look like middlemen, not experts</dd></div>
+  <div class="wrap">
+    <dl class="cs-facts" aria-label="Summary">
       <div><dt>Role</dt><dd>Solo: product, design, data pipeline and frontend</dd></div>
-      <div><dt>Team</dt><dd>Just me</dd></div>
-      <div><dt>Timeline</dt><dd>2026</dd></div>
+      <div><dt>Scope</dt><dd>Weekly ETL, 279 areas, 112 communities, 5,900+ buildings</dd></div>
       <div><dt>Platform</dt><dd>Responsive web, shareable links, PDF</dd></div>
-      <div class="wide"><dt>Scope</dt><dd>Weekly ETL from DLD sales and Ejari rents, aggregation for 279 areas, 112 communities and 5,900+ buildings, the report system and the product around it</dd></div>
-      <div class="wide"><dt>Stage</dt><dd>Live, free early access, onboarding Dubai agents. No paying customers or usage metrics are claimed.</dd></div>
+      <div><dt>Stage</dt><dd>Live, free early access. No paying customers or usage claimed.</dd></div>
     </dl>
-    <div class="tags"><span class="tag">Personal project</span><span class="tag tag-early">Live · free early access</span><span class="tag">Demand not yet validated</span></div>
-    
+    <p class="cs-links"><a href="https://brickbrief.net" target="_blank" rel="noopener" data-track="External project visit">brickbrief.net ↗</a></p>
   </div>
 
-  <nav class="cs-toc" aria-label="On this page"><div class="wrap"><a href="#problem">Problem</a><a href="#framing">Data to workflow</a><a href="#report">The report</a><a href="#workflow">Beyond the report</a><a href="#decisions">Decisions</a><a href="#scope">Scope</a><a href="#outcomes">Stage and outcomes</a></div></nav>
+  <nav class="cs-toc" aria-label="On this page"><div class="wrap"><a href="#problem">Problem</a><a href="#framing">Data to workflow</a><a href="#report">The report</a><a href="#workflow">Beyond the report</a><a href="#decisions">Decisions</a><a href="#scope">Scope</a><a href="#outcomes">Outcomes</a></div></nav>
 
-
-  <div class="wrap">
-    <figure class="shot"><picture><source type="image/webp" srcset="/img/22-brickbrief-home-run-your-business-750.webp 750w, /img/22-brickbrief-home-run-your-business.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/22-brickbrief-home-run-your-business.jpg" alt="BrickBrief homepage: Run your whole Dubai business on official data, with the six tools listed under the headline" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The homepage today. One platform: market reports, off-plan, the client book, today's calls, building watch and agency.</figcaption></figure>
-  </div>
-
-  <section class="wrap case-body" id="problem" aria-labelledby="problem-h">
-    <h2 id="problem-h">The problem</h2>
-    <div class="bodytext">
-      <p>When a client asks "is this a fair price?", most agents answer with a portal screenshot. It's unbranded, unverifiable, and it makes the agent look like a middleman instead of the expert. The official data exists, but not in a form anyone would put their name on.</p>
-      <p class="note"><b>Evidence note.</b> This problem statement comes from my own framing of the market. Interviews or observation sessions with agents are not published here; if they took place, they belong in this section.</p>
+  <section class="cs-statement" id="problem" aria-labelledby="problem-h">
+    <div class="wrap">
+      <p class="cs-k">The problem</p>
+      <h2 id="problem-h">"Is this a fair price?" Most agents answer with a screenshot. <span>It makes them look like middlemen.</span></h2>
+      <ul class="cs-cons cs-cons-3">
+        <li><b>Unbranded</b>A portal screenshot carries someone else's name, not the agent's.</li>
+        <li><b>Unverifiable</b>No source, no dates, nothing a client can check or keep.</li>
+        <li><b>Data exists</b>Official sales and rents are public, but not in a form anyone would sign.</li>
+      </ul>
     </div>
   </section>
 
-  <section class="wrap case-body" id="framing" aria-labelledby="framing-h">
-    <h2 id="framing-h">From data to workflow</h2>
-    <div class="bodytext">
-      <p>The product hypothesis was that raw data is not what an agent needs. They need something they can send, and a reason to send it. That gave BrickBrief three layers:</p>
-      <div class="flow" role="list" aria-label="BrickBrief product layers" style="margin-top:var(--s-4)">
-        <div class="step" role="listitem"><span class="k">Raw data</span><span class="t">Registered sales and Ejari rents</span><span class="d">Dubai Land Department open data, pulled every week.</span></div>
-        <span class="arrow" aria-hidden="true">→</span>
-        <div class="step" role="listitem"><span class="k">Insight</span><span class="t">A report on the agent's letterhead</span><span class="d">Medians, AED per sqm, volume, rents and yields per area, community or building.</span></div>
-        <span class="arrow" aria-hidden="true">→</span>
-        <div class="step key" role="listitem"><span class="k">Workflow</span><span class="t">Who to contact today, and why</span><span class="d">Client book, follow-ups and building watch that turn insight into the next conversation.</span></div>
-      </div>
-    </div>
+  <section class="wrap cs-sec" id="framing" aria-labelledby="framing-h">
+    <div class="cs-split"><div><p class="cs-k">From data to workflow</p><h2 id="framing-h">Agents don't need data. They need a reason to send something.</h2></div>
+    <p class="cs-lede">That hypothesis gave BrickBrief three layers, each turning the one before it into something more useful.</p></div>
+    <ol class="cs-steps cs-steps-3">
+      <li><span>01</span><b>Raw data</b>Registered sales and Ejari rents from Dubai Land Department open data, pulled weekly.</li>
+      <li><span>02</span><b>Insight</b>A report on the agent's letterhead: medians, AED per sqm, volume, rents and yields.</li>
+      <li class="key"><span>03</span><b>Workflow</b>Client book, follow-ups and building watch: who to contact today, and why.</li>
+    </ol>
   </section>
 
-  <section class="wrap case-body" id="report" aria-labelledby="report-h">
-    <h2 id="report-h">The report</h2>
-    <div class="bodytext">
-      <p>BrickBrief turns Dubai Land Department open data into a <em>document</em>: median prices, price per square metre, sales volume, rents and yields for any of 279 areas, 112 communities and 5,900+ buildings, from registered sales and Ejari rents pulled every week.</p>
-      <p>The report carries the agent's letterhead: name, agency, brand colour, logo and RERA number. Share it as a link that previews in WhatsApp as a card with the agent's name on it, or save it as a PDF. The agent gets an email the moment the client opens it.</p>
-    </div>
+  <section class="wrap cs-sec" id="report" aria-labelledby="report-h">
+    <div class="cs-split"><div><p class="cs-k">The report</p><h2 id="report-h">A document, on the agent's letterhead.</h2></div>
+    <p class="cs-lede">Any of 279 areas, 112 communities and 5,900+ buildings, branded with the agent's name, agency, colour, logo and RERA number. It shares as a WhatsApp preview card or a PDF, and the agent gets an email the moment the client opens it.</p></div>
+    <div class="cs-shots"><figure class="shot"><picture><source type="image/webp" srcset="/img/23-brickbrief-area-report-letterhead-750.webp 750w, /img/23-brickbrief-area-report-letterhead.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/23-brickbrief-area-report-letterhead.jpg" alt="BrickBrief report for Jumeirah Village Circle on an agent letterhead, with the Arabic name, source and data dates, and a registered-sales stamp" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The report: the agent's letterhead, the Arabic area name, the source and data dates, and a stamp for registered sales only. A document a client keeps.</figcaption></figure><figure class="shot"><picture><source type="image/webp" srcset="/img/24-brickbrief-areas-search-the-register-750.webp 750w, /img/24-brickbrief-areas-search-the-register.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/24-brickbrief-areas-search-the-register.jpg" alt="BrickBrief areas index: search 279 areas, 112 communities and 5,901 buildings, ranked by sales with trend and median price" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The whole register in one search: areas, communities and buildings, ranked by sales with the trend and median beside each.</figcaption></figure></div>
   </section>
-  <div class="wrap">
-    <figure class="shot"><picture><source type="image/webp" srcset="/img/23-brickbrief-area-report-letterhead-750.webp 750w, /img/23-brickbrief-area-report-letterhead.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/23-brickbrief-area-report-letterhead.jpg" alt="BrickBrief report for Jumeirah Village Circle on an agent letterhead, with the Arabic name, source and data dates, and a registered-sales stamp" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The report: the agent's letterhead, the Arabic area name, the source and data dates, and a stamp for registered sales only. A document a client keeps.</figcaption></figure>
-    <figure class="shot"><picture><source type="image/webp" srcset="/img/24-brickbrief-areas-search-the-register-750.webp 750w, /img/24-brickbrief-areas-search-the-register.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/24-brickbrief-areas-search-the-register.jpg" alt="BrickBrief areas index: search 279 areas, 112 communities and 5,901 buildings, ranked by sales with trend and median price" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The whole register in one search: areas, communities and buildings, ranked by sales with the trend and median beside each.</figcaption></figure>
-  </div>
 
-  <section class="wrap case-body" id="workflow" aria-labelledby="workflow-h">
-    <h2 id="workflow-h">Beyond the report</h2>
-    <div class="bodytext">
-      <p>The report wins the first conversation. The rest of BrickBrief keeps the next ones coming. A <em>client book</em> holds each client's properties, imported from a spreadsheet, with off-plan payment plans and a portfolio page in English or Arabic.</p>
-      <p><em>Today</em> is a list each morning of who to contact and why: a lease ending, a handover, an instalment due, a price or rent move. Every message comes drafted. <em>Building watch</em> shows how many leases end in the buildings an agent farms. <em>Agency</em> puts one letterhead across the whole office, with each agent's activity beside it.</p>
-    </div>
+  <section class="wrap cs-sec" id="workflow" aria-labelledby="workflow-h">
+    <div class="cs-split"><div><p class="cs-k">Beyond the report</p><h2 id="workflow-h">The report wins the first conversation. The rest keeps them coming.</h2></div>
+    <p class="cs-lede"><b>Client book</b> holds each client's properties and off-plan payment plans. <b>Today</b> lists who to contact each morning and why, with the message drafted. <b>Building watch</b> counts leases ending in the buildings an agent farms. <b>Agency</b> puts one letterhead across the office.</p></div>
+    <div class="cs-shots"><figure class="shot"><picture><source type="image/webp" srcset="/img/25-brickbrief-today-who-to-follow-up-750.webp 750w, /img/25-brickbrief-today-who-to-follow-up.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/25-brickbrief-today-who-to-follow-up.jpg" alt="BrickBrief Today list with clients to contact and a drafted WhatsApp message, beside a client's own property update page" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>Today: who to contact and what to say, with the message drafted. Beside it, the update page the client opens from that message.</figcaption></figure><figure class="shot"><picture><source type="image/webp" srcset="/img/26-brickbrief-client-book-750.webp 750w, /img/26-brickbrief-client-book.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/26-brickbrief-client-book.jpg" alt="BrickBrief client book showing clients, their properties and each one's next date, with an off-plan payment plan" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The client book: every client, their properties and the next date that matters, down to off-plan instalments.</figcaption></figure></div>
   </section>
-  <div class="wrap">
-    <figure class="shot"><picture><source type="image/webp" srcset="/img/25-brickbrief-today-who-to-follow-up-750.webp 750w, /img/25-brickbrief-today-who-to-follow-up.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/25-brickbrief-today-who-to-follow-up.jpg" alt="BrickBrief Today list with clients to contact and a drafted WhatsApp message, beside a client's own property update page" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>Today: who to contact and what to say, with the message drafted. Beside it, the update page the client opens from that message.</figcaption></figure>
-    <figure class="shot"><picture><source type="image/webp" srcset="/img/26-brickbrief-client-book-750.webp 750w, /img/26-brickbrief-client-book.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/26-brickbrief-client-book.jpg" alt="BrickBrief client book showing clients, their properties and each one's next date, with an off-plan payment plan" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The client book: every client, their properties and the next date that matters, down to off-plan instalments.</figcaption></figure>
-  </div>
 
-  <section class="wrap case-body" id="decisions" aria-labelledby="dec-h">
-    <h2 id="dec-h">Key decisions</h2>
-    <div class="bodytext dec">
+  <section class="wrap cs-sec" id="decisions" aria-labelledby="dec-h">
+    <div class="cs-split"><div><p class="cs-k">Key decisions</p><h2 id="dec-h">Four calls that shaped the product.</h2></div>
+    <p class="cs-lede">Each one traded something easy or impressive for something an agent could trust.</p></div>
+    <div class="cs-body dec">
       <article><h3>A document, not a dashboard</h3><dl>
         <dt>Decision</dt><dd>White paper on a dark shell, serif headings, numbered sections, a methodology block and a reference number.</dd>
         <dt>Instead of</dt><dd>An analytics dashboard with charts and filters.</dd>
@@ -148,10 +126,10 @@
     </div>
   </section>
 
-  <section class="wrap case-body" id="scope" aria-labelledby="scope-h">
-    <h2 id="scope-h">Scope: shipped and left out</h2>
-    <div class="bodytext">
-      <div class="split">
+  <section class="wrap cs-sec" id="scope" aria-labelledby="scope-h">
+    <div class="cs-split"><div><p class="cs-k">Scope</p><h2 id="scope-h">What shipped, and what was left out on purpose.</h2></div>
+    <p class="cs-lede">Anything not listed as shipped (for example AI-written reports or lead generation) is not part of the product today and isn't claimed here.</p></div>
+    <div class="cs-body"><div class="split">
         <div><h3><span class="tag tag-live">Shipped</span></h3><ul>
           <li>Area, community and building reports from DLD sales and Ejari rents, refreshed weekly</li>
           <li>Agent letterhead, WhatsApp preview cards, save to PDF, read alerts</li>
@@ -163,18 +141,17 @@
           <li>Individual lease details in Building watch: counts only</li>
           <li>Automated sending of client messages</li>
           <li>BrickBrief branding on the deliverable</li></ul></div>
-      </div>
-      <p class="note">Anything not listed as shipped (for example AI-written reports or lead generation) is not part of the product today and is not claimed here.</p>
-    </div>
+      </div></div>
   </section>
 
-  <section class="wrap case-body" id="outcomes" aria-labelledby="out-h">
-    <h2 id="out-h">Stage and outcomes</h2>
-    <div class="bodytext">
-      <p><em>Shipped.</em> Live at brickbrief.net. The whole pipeline is mine: ETL, aggregation, report system and frontend.</p>
-      <p><em>Stage.</em> Free early access, onboarding Dubai agents. BrickBrief has not yet shown product-market fit, and no paying customers, retention or engagement figures are claimed.</p>
-      <p><em>What would prove it.</em> Agents sending reports to real clients, clients opening them, and agents coming back to Today each morning. Those are the measures I would report here once there is enough usage to mean something.</p>
+  <section class="wrap cs-sec" id="outcomes" aria-labelledby="out-h">
+    <p class="cs-k">Stage and outcomes</p><h2 id="out-h" class="cs-h">Live, and early.</h2>
+    <div class="cs-out">
+      <div><b>Live</b><span>at brickbrief.net. The whole pipeline is mine: ETL, aggregation, report system and frontend.</span></div>
+      <div><b>279</b><span>areas, plus 112 communities and 5,900+ buildings, refreshed every week</span></div>
+      <div><b>Next</b><span>proof: agents sending reports, clients opening them, agents returning to Today each morning</span></div>
     </div>
+    <p class="cs-note">What I can share: BrickBrief is in free early access and hasn't shown product-market fit. No paying customers, retention or engagement figures are claimed, and agent interviews aren't published here.</p>
   </section>
 
   <div class="wrap"><a class="cs-next" href="/work/orfyx">

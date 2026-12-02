@@ -46,79 +46,62 @@
 </nav>
 
 <main id="main" tabindex="-1">
-<article id="case-mizan" class="case ink v2" data-canvas data-canvas-auto=".case-title" data-canvas-delay="900">
-  <div class="wrap case-hero cs-hero">
+<article id="case-mizan" class="case ink" data-canvas data-canvas-auto=".case-title" data-canvas-delay="900">
+
+  <header class="wrap cs-hero">
     <a class="back" href="/#work"><span class="ar" aria-hidden="true">←</span>&nbsp; All work</a>
-    <p class="cs-eyebrow">05 / Independent product · 2025-26 · Design, Frontend</p>
+    <p class="cs-eyebrow">05 · Independent product · 2025 – 26</p>
     <h1 class="case-title" data-layer="text">Mizan</h1>
-    <p class="case-lede reveal" data-layer="text">Know the fair price before you pay. See what UAE residents actually pay, laid over advertised list prices.</p>
-    <a class="livelink reveal" href="https://www.mizan-price.com/" target="_blank" rel="noopener"><span class="dot"></span>Visit live site: mizan-price.com</a>
-    <div class="case-meta reveal" data-layer>
-      <div><div class="k">Role</div><div class="v">Solo: design & build</div></div>
-      <div><div class="k">Type</div><div class="v">Consumer, Web</div></div>
-      <div><div class="k">Coverage</div><div class="v">All 7 emirates</div></div>
-      <div><div class="k">Status</div><div class="v">Live, UAE</div></div>
-    </div>
-  </div>
+    <p class="cs-sub">Know the fair price before you pay. What UAE residents actually pay, laid over advertised list prices.</p>
+  </header>
 
-  <div class="wrap"><figure class="cover"><picture><source type="image/webp" srcset="/img/30-mizan-cover-750.webp 750w, /img/30-mizan-cover.webp 1448w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/30-mizan-cover.jpg" alt="Mizan price checker on a desktop monitor: Know the fair price before you pay, with the going-rate verdict and price scale" fetchpriority="high" decoding="async" width="1448" height="1086"></picture></figure></div>
+  <div class="wrap"><figure class="cs-cover"><picture><source type="image/webp" srcset="/img/30-mizan-cover-750.webp 750w, /img/30-mizan-cover.webp 1448w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/30-mizan-cover.jpg" alt="Mizan price checker on a desktop monitor: Know the fair price before you pay, with the going-rate verdict and price scale" fetchpriority="high" decoding="async" width="1448" height="1086"></picture></figure></div>
 
-  <div class="wrap cs-meta">
-    <dl class="exec" aria-label="Executive summary">
-      <div class="wide"><dt>Problem</dt><dd>Quoted prices for everyday UAE services often differ from what people actually pay, and residents have no reference point to judge a quote</dd></div>
-      <div class="wide"><dt>Approach</dt><dd>Two layers shown side by side (advertised list prices and community-reported paid prices) ending in a plain verdict: fair, steep or walk away</dd></div>
+  <div class="wrap">
+    <dl class="cs-facts" aria-label="Summary">
       <div><dt>Role</dt><dd>Solo: concept, data model, design, frontend</dd></div>
-      <div><dt>Platform</dt><dd>Mobile-first web, English and Arabic</dd></div>
       <div><dt>Coverage</dt><dd>48 services, rent, motor; all 7 emirates</dd></div>
-      <div><dt>Timeline</dt><dd>2025 – 26</dd></div>
-      <div class="wide"><dt>Hardest problem</dt><dd>Trust in community data: outliers, thin samples and saying "not enough data" instead of guessing</dd></div>
-      <div class="wide"><dt>Verified deliverable</dt><dd>Live product; 107 pages mirrored in Arabic (214 indexed URLs)</dd></div>
+      <div><dt>Platform</dt><dd>Mobile-first web, English and Arabic</dd></div>
+      <div><dt>Shipped</dt><dd>Live · 107 pages mirrored in Arabic (214 URLs)</dd></div>
     </dl>
-    <div class="tags"><span class="tag">Personal project</span><span class="tag tag-live">Live</span><span class="tag">Usage figures not claimed</span></div>
-    
+    <p class="cs-links"><a href="https://www.mizan-price.com/" target="_blank" rel="noopener">mizan-price.com ↗</a></p>
   </div>
 
   <nav class="cs-toc" aria-label="On this page"><div class="wrap"><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#decisions">Decisions</a><a href="#ia">Structure</a><a href="#flow">User flow</a><a href="#states">States</a><a href="#outcome">Outcome</a></div></nav>
 
-
-  <div class="wrap">
-    <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/09-mizan-services-checker-advertised-vs-paid-750.webp 750w, /img/09-mizan-services-checker-advertised-vs-paid.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/09-mizan-services-checker-advertised-vs-paid.jpg" alt="The Mizan price checker: pick a service and area, with the advertised range shown next to what residents actually paid" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The core flow. Pick a service and area, and the advertised range sits next to what residents paid. The verdict updates as you go.</figcaption></figure>
-  </div>
-
-  <div class="wrap case-body reveal" id="problem">
-    <h2 data-layer="text" id="problem-h">The problem</h2>
-    <div class="bodytext">
-      <p>Across the UAE, the price you're quoted for everyday services (AC cleaning, a haircut, movers, a gym) often isn't what people actually pay. Markups and opaque pricing leave residents with no reference point, and no way to tell whether a quote is fair or steep.</p>
+  <section class="cs-statement" id="problem" aria-labelledby="problem-h">
+    <div class="wrap">
+      <p class="cs-k">The problem</p>
+      <h2 id="problem-h">The price you're quoted often isn't what people pay. <span>And there's no way to tell.</span></h2>
+      <ul class="cs-cons cs-cons-3">
+        <li><b>Everyday services</b>AC cleaning, a haircut, movers, a gym: quotes vary widely for the same job.</li>
+        <li><b>Opaque markups</b>Advertised prices and real prices drift apart, out of sight.</li>
+        <li><b>No reference</b>Residents can't judge whether a quote is fair or steep.</li>
+      </ul>
     </div>
-  </div>
-  <div class="wrap case-body reveal" id="how">
-    <h2 data-layer="text" id="how-h">How it works</h2>
-    <div class="bodytext">
-      <p>Mizan (<em>ميزان</em>, "the scale") shows two layers side by side: the <em>market estimate</em> (advertised list prices harvested from the web) and the <em>paid range</em> (what residents report actually paying). Pick a service and your area, enter the price you were quoted, and it returns a verdict: <em>fair, steep, or walk away</em>.</p>
-      <p>The paid layer is community-reported and anonymous, with outlier trimming so one odd price can't skew the result, and it sharpens with every report. Free to use, no paid placements, across all seven emirates.</p>
+  </section>
+
+  <section class="wrap cs-sec" id="how" aria-labelledby="how-h">
+    <div class="cs-split"><div><p class="cs-k">How it works</p><h2 id="how-h">Two layers, one verdict.</h2></div>
+    <p class="cs-lede">Mizan (ميزان, "the scale") shows the market estimate from advertised prices next to the paid range residents report. Enter the price you were quoted and it returns a verdict: fair, steep, or walk away. Reports are anonymous and outlier-trimmed. Free, no paid placements, all seven emirates.</p></div>
+    <div class="cs-shots cs-shots-1"><figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/09-mizan-services-checker-advertised-vs-paid-750.webp 750w, /img/09-mizan-services-checker-advertised-vs-paid.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/09-mizan-services-checker-advertised-vs-paid.jpg" alt="The Mizan price checker: pick a service and area, with the advertised range shown next to what residents actually paid" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>The core flow. Pick a service and area, and the advertised range sits next to what residents paid. The verdict updates as you go.</figcaption></figure></div>
+    <div class="cs-shots cs-shots-3"><figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/10-mizan-rent-checker-rera-increase-750.webp 750w, /img/10-mizan-rent-checker-rera-increase.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/10-mizan-rent-checker-rera-increase.jpg" alt="Mizan Rent: typical asking versus signed rents by community, with a calculator for the maximum legal increase under RERA" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>Rent: typical asking vs signed rents by community, plus a calculator for the maximum increase a landlord can legally charge under RERA.</figcaption></figure><figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/11-mizan-motor-service-repair-quotes-750.webp 750w, /img/11-mizan-motor-service-repair-quotes.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/11-mizan-motor-service-repair-quotes.jpg" alt="Mizan Motor: service and repair quotes by car make, body type and job, with car rental and used-car value tabs" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>Motor: service &amp; repair quotes by car make, body type and job, with car rental and used-car value alongside.</figcaption></figure><figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/12-mizan-services-dark-mode-750.webp 750w, /img/12-mizan-services-dark-mode.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/12-mizan-services-dark-mode.jpg" alt="Mizan in dark mode, where the residents-paid range stays locked until you add a price" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>Dark mode, plus the reveal mechanic: residents-paid stays locked until you add a price of your own.</figcaption></figure></div>
+  </section>
+
+  <section class="wrap cs-sec" id="decisions" aria-labelledby="decisions-h">
+    <div class="cs-split"><div><p class="cs-k">Design decisions</p><h2 id="decisions-h">The gap is the product.</h2></div>
+    <p class="cs-lede">Each decision keeps the user from doing the work Mizan exists to remove.</p></div>
+    <div class="cs-out cs-dec">
+      <div><b>Two layers, never blended</b><span>Averaging advertised and paid into one number would hide the markup story people come to see.</span></div>
+      <div><b>A verdict, not a dataset</b><span>Raw ranges push the judgement back onto the user. Every check ends in plain language: fair, steep, or walk away.</span></div>
+      <div><b>Trust before scale</b><span>Anonymous, per-area, outlier-trimmed reports, launched deep in fewer cells. A wrong answer costs more than no answer.</span></div>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap">
-    <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/10-mizan-rent-checker-rera-increase-750.webp 750w, /img/10-mizan-rent-checker-rera-increase.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/10-mizan-rent-checker-rera-increase.jpg" alt="Mizan Rent: typical asking versus signed rents by community, with a calculator for the maximum legal increase under RERA" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>Rent: typical asking vs signed rents by community, plus a calculator for the maximum increase a landlord can legally charge under RERA.</figcaption></figure>
-    <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/11-mizan-motor-service-repair-quotes-750.webp 750w, /img/11-mizan-motor-service-repair-quotes.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/11-mizan-motor-service-repair-quotes.jpg" alt="Mizan Motor: service and repair quotes by car make, body type and job, with car rental and used-car value tabs" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>Motor: service &amp; repair quotes by car make, body type and job, with car rental and used-car value alongside.</figcaption></figure>
-    <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/12-mizan-services-dark-mode-750.webp 750w, /img/12-mizan-services-dark-mode.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/12-mizan-services-dark-mode.jpg" alt="Mizan in dark mode, where the residents-paid range stays locked until you add a price" loading="lazy" decoding="async" width="1500" height="772"></picture><figcaption>Dark mode, plus the reveal mechanic: residents-paid stays locked until you add a price of your own.</figcaption></figure>
-  </div>
-
-  <div class="wrap case-body reveal" id="decisions">
-    <h2 data-layer="text" id="decisions-h">Design decisions</h2>
-    <div class="bodytext">
-      <p><em>Two layers, never blended.</em> The obvious version averaged advertised and paid prices into one number. I rejected it, because the gap between what's advertised and what residents actually pay <em>is</em> the product. Collapsing it hides the exact markup story people come to see.</p>
-      <p><em>A verdict, not a dataset.</em> Early screens showed the raw price ranges and stopped. That pushes the judgment back onto the user, which is the very work Mizan exists to remove. So every check ends in plain language: <em>fair, steep, or walk away</em>.</p>
-      <p><em>Trust before scale.</em> Open community averages are easy to skew, so reports are anonymous, per-area, and outlier-trimmed. One odd price can't move a verdict. And it launches deep in fewer service-area cells rather than shallow everywhere, because a wrong answer costs more trust than no answer.</p>
-    </div>
-  </div>
-
-  <div class="wrap case-body reveal" id="ia">
-    <h2 data-layer="text" id="ia-h">Information architecture</h2>
-    <div class="bodytext">
-      <p>One checker at the root, then a wide SEO surface underneath: <em>107 pages</em> across three verticals, each one its own guide so a search for "AC cleaning price Dubai" lands directly on the answer. Every page is mirrored 1:1 in Arabic, which doubles it to 214 indexed URLs.</p>
-      <div class="ux" data-layer>
+  <section class="wrap cs-sec" id="ia" aria-labelledby="ia-h">
+    <div class="cs-split"><div><p class="cs-k">Information architecture</p><h2 id="ia-h">One checker, 214 ways in.</h2></div>
+    <p class="cs-lede">A wide SEO surface under one checker: 107 pages across three verticals, each its own guide, so "AC cleaning price Dubai" lands right on the answer. Every page is mirrored in Arabic.</p></div>
+    <div class="cs-body"><div class="ux" data-layer>
         <div class="ux-cap">Site map: 107 pages × 2 languages = 214 indexed URLs</div>
         <div class="ia">
           <div class="sf">
@@ -143,13 +126,12 @@
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap case-body reveal" id="flow">
-    <h2 data-layer="text" id="flow-h">User flow</h2>
-    <div class="bodytext">
-      <p>Three inputs to a verdict. The whole point is that it ends in a <em>judgement</em>, not a chart. A second loop feeds the paid layer: anyone who just checked a price is the best-placed person to report one.</p>
-      <div class="ux" data-layer>
+  <section class="wrap cs-sec" id="flow" aria-labelledby="flow-h">
+    <div class="cs-split"><div><p class="cs-k">User flow</p><h2 id="flow-h">Three inputs to a judgement.</h2></div>
+    <p class="cs-lede">It ends in a verdict, not a chart. A second loop keeps the data alive: anyone who just checked a price is the best-placed person to report one.</p></div>
+    <div class="cs-body"><div class="ux" data-layer>
         <div class="ux-cap">Primary flow: check a price</div>
         <div class="flow">
           <div class="step"><span class="k">01</span><span class="t">Service</span><span class="d">"What are you paying for?" Pick from 48 services.</span></div>
@@ -172,13 +154,12 @@
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap case-body reveal" id="states">
-    <h2 data-layer="text" id="states-h">States &amp; edge cases</h2>
-    <div class="bodytext">
-      <p>A price tool is only trusted if it admits what it doesn't know. The hardest state isn't a steep quote. It's <em>thin data</em>, where saying nothing beats guessing.</p>
-      <div class="ux" data-layer>
+  <section class="wrap cs-sec" id="states" aria-labelledby="states-h">
+    <div class="cs-split"><div><p class="cs-k">States &amp; edge cases</p><h2 id="states-h">Admit what it doesn't know.</h2></div>
+    <p class="cs-lede">The hardest state isn't a steep quote. It's thin data, where saying nothing beats guessing.</p></div>
+    <div class="cs-body"><div class="ux" data-layer>
         <div class="states">
           <div class="s"><span class="t"><span class="dot" style="background:#4ADE80"></span>Fair</span><span class="d">Quote sits inside the paid range. Confirm and move on.</span></div>
           <div class="s"><span class="t"><span class="dot" style="background:#FACC15"></span>Steep</span><span class="d">Above paid, below advertised. Shows the gap in dirhams.</span></div>
@@ -189,15 +170,17 @@
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap case-body reveal" id="outcome">
-    <h2 data-layer="text" id="outcome-h">Outcome</h2>
-    <div class="bodytext">
-      <p><em>Shipped.</em> The whole loop (the concept, the two-layer data model, the full interface) is built and live, including an Arabic version.</p>
-      <p><em>Not claimed.</em> Visitor numbers, report volumes or accuracy rates. The paid layer depends on community reports, so its coverage varies by service and area, and the interface says so.</p>
+  <section class="wrap cs-sec" id="outcome" aria-labelledby="outcome-h">
+    <p class="cs-k">Outcome</p><h2 id="outcome-h" class="cs-h">What shipped.</h2>
+    <div class="cs-out">
+      <div><b>Live</b><span>the whole loop: concept, two-layer data model and full interface</span></div>
+      <div><b>214</b><span>indexed URLs: 107 pages in English, mirrored in Arabic</span></div>
+      <div><b>7</b><span>emirates covered across 48 services, rent and motor</span></div>
     </div>
-  </div>
+    <p class="cs-note">What I can share: visitor numbers, report volumes and accuracy rates aren't claimed. The paid layer depends on community reports, so coverage varies by service and area, and the interface says so.</p>
+  </section>
 
   <div class="wrap"><a class="cs-next" href="/work/bitdelta">
     <span class="cs-k">Next case study</span>

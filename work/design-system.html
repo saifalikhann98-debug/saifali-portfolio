@@ -45,103 +45,87 @@
 </nav>
 
 <main id="main" tabindex="-1">
-<article id="case-design-system" class="case ink v2">
-  <div class="wrap case-hero cs-hero">
+<article id="case-design-system" class="case ink">
+
+  <header class="wrap cs-hero">
     <a class="back" href="/#work"><span class="ar" aria-hidden="true">←</span>&nbsp; All work</a>
-    <p class="cs-eyebrow">02 / Design system, in-house at D24 · 2021 – now · Web, iOS, Android</p>
+    <p class="cs-eyebrow">02 · Design system, in-house at D24 · 2021 – now</p>
     <h1 class="case-title">Design System</h1>
-    <p class="cs-sub">Scaling one design language across a multi-brand fintech ecosystem: three trading products and four white-label platforms, built from one core and re-themed per brand.</p>
-  </div>
+    <p class="cs-sub">One design language across three trading products and four white-label platforms, built from one core and re-themed per brand.</p>
+  </header>
 
-  <div class="wrap"><figure class="cover"><picture><source type="image/webp" srcset="/img/27-design-system-cover-750.webp 750w, /img/27-design-system-cover.webp 1672w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/27-design-system-cover.jpg" alt="Design system foundations: Inter type scale, colour palette, spacing scale, buttons, controls, inputs, status chips and icon buttons" fetchpriority="high" decoding="async" width="1672" height="941"></picture></figure></div>
+  <div class="wrap"><figure class="cs-cover"><picture><source type="image/webp" srcset="/img/27-design-system-cover-750.webp 750w, /img/27-design-system-cover.webp 1672w" sizes="(max-width:1280px) 92vw, 1136px"><img src="/img/27-design-system-cover.jpg" alt="Design system foundations: Inter type scale, colour palette, spacing scale, buttons, controls, inputs, status chips and icon buttons" fetchpriority="high" decoding="async" width="1672" height="941"></picture></figure></div>
 
-  <div class="wrap cs-meta">
-    <dl class="exec" aria-label="Executive summary">
-      <div class="wide"><dt>Problem</dt><dd>Several trading products and brands, each with its own audience, rules and look, shipped by one engineering organisation, with white-label partners who needed to launch fast.</dd></div>
-      <div class="wide"><dt>Approach</dt><dd>One shared core of components and patterns, with brand themes on top, and a developer handoff process so engineering builds from a single source of truth.</dd></div>
+  <div class="wrap">
+    <dl class="cs-facts" aria-label="Summary">
       <div><dt>Role</dt><dd>Built and own the system and the handoff process</dd></div>
-      <div><dt>Team</dt><dd>Team of six designers; 20+ engineers build from the system</dd></div>
-      <div><dt>Timeline</dt><dd>Nov 2021 – now</dd></div>
+      <div><dt>Team</dt><dd>Six designers; 20+ engineers build from it</dd></div>
       <div><dt>Platforms</dt><dd>Web, iOS, Android; light and dark themes</dd></div>
-      <div class="wide"><dt>Scope</dt><dd>Tokens, components, patterns and the design-to-engineering handoff for BitDelta, BitDelta Pro, BitDelta India, DIFX, DoshFX, OFZA and Visiion</dd></div>
-      <div class="wide"><dt>Verified deliverable</dt><dd>Five shipped platforms on one system; each white-label platform launched in two weeks or less</dd></div>
+      <div><dt>Shipped</dt><dd>5 platforms on one system · white-label in ≤ 2 weeks</dd></div>
     </dl>
-    <div class="tags"><span class="tag tag-pro">Professional</span><span class="tag tag-live">In production</span><span class="tag">Confidential details withheld</span></div>
-    
+    <p class="cs-links"><a href="/orfyx-design-system">Orfyx design system &amp; UI kit →</a><a href="/work/bitdelta">BitDelta case study →</a></p>
   </div>
 
   <nav class="cs-toc" aria-label="On this page"><div class="wrap"><a href="#context">Context</a><a href="#problem">Problem</a><a href="#architecture">Architecture</a><a href="#themes">Brand themes</a><a href="#whitelabel">White-label</a><a href="#governance">Governance</a><a href="#code">Design to code</a><a href="#outcomes">Outcomes</a></div></nav>
 
-
-  <section class="wrap case-body" id="context" aria-labelledby="context-h">
-    <h2 id="context-h">Context</h2>
-    <div class="bodytext">
-      <p>D24 Fintech Group runs a family of trading products. <em>BitDelta</em> is the crypto exchange. <em>BitDelta Pro</em> offers CFDs across forex, equities, indices, commodities and crypto. <em>BitDelta India</em> is an INR-native exchange for the Indian market. Around them sit white-label platforms (DIFX, DoshFX, OFZA and Visiion) built on the same technology for other brands.</p>
-      <p>Each product has its own audience, rules and brand. They share one engineering organisation, and the group's platforms together serve 400K+ verified users across 150+ countries (a company figure, not one I attribute to the design system).</p>
-    </div>
+  <section class="wrap cs-sec cs-split" id="context" aria-labelledby="context-h">
+    <div><p class="cs-k">Context</p><h2 id="context-h">Many brands, one engineering team.</h2></div>
+    <p class="cs-lede">D24 Fintech Group runs a family of trading products, each with its own audience, rules and brand, and all built by one engineering organisation. Together the group's platforms serve 400K+ verified users across 150+ countries (a company figure, not one I attribute to the system).</p>
   </section>
+  <div class="wrap"><div class="cs-fam">
+    <div><span class="cs-k">Crypto exchange</span><h3>BitDelta</h3><p>Spot and derivatives on web and mobile.</p></div>
+    <div><span class="cs-k">Multi-asset CFDs</span><h3>BitDelta Pro</h3><p>Forex, equities, indices, commodities and crypto.</p></div>
+    <div><span class="cs-k">India</span><h3>BitDelta India</h3><p>INR-native exchange for the Indian market.</p></div>
+  </div></div>
 
-  <section class="wrap case-body" id="problem" aria-labelledby="problem-h">
-    <h2 id="problem-h">The problem</h2>
-    <div class="bodytext">
-      <p>Without a shared system, every new brand would mean redesigning the same financial screens (balances, markets, deposits, verification) and every engineering team rebuilding them. Two constraints made that untenable:</p>
-      <ul class="bl">
-        <li><b>Brand distinctness.</b> White-label partners needed a product that looked like theirs, not a recoloured BitDelta.</li>
-        <li><b>Speed.</b> White-label platforms had to launch in weeks, not quarters.</li>
-        <li><b>Consistency of financial patterns.</b> The way a balance, a fee or a verification step is shown should read the same way on every brand.</li>
+  <section class="cs-statement" id="problem" aria-labelledby="problem-h">
+    <div class="wrap">
+      <p class="cs-k">The problem</p>
+      <h2 id="problem-h">Without a system, every new brand means rebuilding the same screens. <span>Again.</span></h2>
+      <ul class="cs-cons cs-cons-3">
+        <li><b>Brand distinctness</b>White-label partners needed a product that looked like theirs, not a recoloured BitDelta.</li>
+        <li><b>Speed</b>White-label platforms had to launch in weeks, not quarters.</li>
+        <li><b>Consistent finance patterns</b>A balance, a fee or a verification step should read the same way on every brand.</li>
       </ul>
-      <p class="note"><b>Evidence note.</b> The specific inconsistencies the system replaced, and their cost, are not documented on this page yet. They are listed as required evidence rather than reconstructed from memory.</p>
     </div>
   </section>
 
-  <section class="wrap case-body" id="architecture" aria-labelledby="arch-h">
-    <h2 id="arch-h">Architecture</h2>
-    <div class="bodytext">
-      <p>The system separates what must stay the same from what each brand can change. The layers below are the ones visible in the shipped products. Token names and component inventories are internal and not reproduced here.</p>
-      <div class="layers" style="margin-top:var(--s-5)">
+  <section class="wrap cs-sec" id="architecture" aria-labelledby="arch-h">
+    <div class="cs-split"><div><p class="cs-k">Architecture</p><h2 id="arch-h">What stays fixed, and what each brand can change.</h2></div>
+    <p class="cs-lede">The layers below are the ones visible in the shipped products. Token names and component inventories are internal and not reproduced here.</p></div>
+    <div class="cs-body"><div class="layers" style="margin-top:var(--s-5)">
         <div class="ly var"><span class="k">Product layer</span><div><div class="t">Market-specific features</div><div class="d">For example INR-native flows in BitDelta India and multi-asset instruments in BitDelta Pro. Built from shared components; not shared back unless reusable.</div></div></div>
         <div class="ly var"><span class="k">Brand theme</span><div><div class="t">Colour, logo, light or dark</div><div class="d">What changes per brand. BitDelta ships dark, BitDelta Pro light, BitDelta India in its own brand, on the same layouts.</div></div></div>
         <div class="ly"><span class="k">Shared core</span><div><div class="t">Components and patterns</div><div class="d">What never changes per brand: layouts and financial patterns such as the balance-first home screen.</div></div></div>
         <div class="ly"><span class="k">Handoff</span><div><div class="t">Single source of truth for engineering</div><div class="d">The developer handoff process I own, so 20+ engineers build from the same specification.</div></div></div>
-      </div>
+      </div></div>
+  </section>
+
+  <section class="wrap cs-sec" id="themes" aria-labelledby="themes-h">
+    <div class="cs-split"><div><p class="cs-k">One pattern, three brands</p><h2 id="themes-h">Same structure, different brand.</h2></div>
+    <p class="cs-lede">The clearest public evidence of the system is the same balance-first home shipping in three brands. The structure is identical; the theme is not.</p></div>
+    <div class="cs-trio">
+      <figure><img src="/img/16-bitdelta-web-home.jpg" alt="bitdelta.com homepage on a dark theme" loading="lazy" decoding="async" width="1500" height="740"><figcaption><b>BitDelta</b> Dark brand theme</figcaption></figure>
+      <figure><img src="/img/17-bitdelta-pro-web-home.jpg" alt="bitdelta.pro homepage on a light theme" loading="lazy" decoding="async" width="1500" height="740"><figcaption><b>BitDelta Pro</b> Light theme</figcaption></figure>
+      <figure><img src="/img/18-bitdelta-india-web-home.jpg" alt="bitdelta.in homepage in the India brand" loading="lazy" decoding="async" width="1500" height="740"><figcaption><b>BitDelta India</b> India brand</figcaption></figure>
     </div>
   </section>
 
-  <section class="wrap case-body" id="themes" aria-labelledby="themes-h">
-    <h2 id="themes-h">One pattern, three brands</h2>
-    <div class="bodytext">
-      <p>The clearest public evidence of the system is the same <em>balance-first home pattern</em> shipping in three brands. The structure is identical; the theme is not.</p>
-    </div>
-  </section>
-  <div class="wrap">
-    <div class="themes">
-      <figure class="shot"><picture><source type="image/webp" srcset="/img/16-bitdelta-web-home-750.webp 750w, /img/16-bitdelta-web-home.webp 1500w" sizes="(max-width:820px) 92vw, 400px"><img src="/img/16-bitdelta-web-home.jpg" alt="bitdelta.com homepage with the BitDelta app home screen on a dark theme" loading="lazy" decoding="async" width="1500" height="740"></picture><figcaption><b>BitDelta</b>Crypto exchange. Dark brand theme.</figcaption></figure>
-      <figure class="shot"><picture><source type="image/webp" srcset="/img/17-bitdelta-pro-web-home-750.webp 750w, /img/17-bitdelta-pro-web-home.webp 1500w" sizes="(max-width:820px) 92vw, 400px"><img src="/img/17-bitdelta-pro-web-home.jpg" alt="bitdelta.pro homepage with the BitDelta Pro app home screen on a light theme" loading="lazy" decoding="async" width="1500" height="740"></picture><figcaption><b>BitDelta Pro</b>Multi-asset CFDs. Same home, light theme.</figcaption></figure>
-      <figure class="shot"><picture><source type="image/webp" srcset="/img/18-bitdelta-india-web-home-750.webp 750w, /img/18-bitdelta-india-web-home.webp 1500w" sizes="(max-width:820px) 92vw, 400px"><img src="/img/18-bitdelta-india-web-home.jpg" alt="bitdelta.in homepage with the BitDelta India app" loading="lazy" decoding="async" width="1500" height="740"></picture><figcaption><b>BitDelta India</b>INR-native exchange. Same home, India brand.</figcaption></figure>
-    </div>
-  </div>
-
-  <section class="wrap case-body" id="whitelabel" aria-labelledby="wl-h">
-    <h2 id="wl-h">White-label at speed</h2>
-    <div class="bodytext">
-      <p>The same system carried four white-label platforms: <em>DIFX</em>, <em>DoshFX</em> (FX trading, web and mobile app), <em>OFZA</em> (dashboards and market views) and <em>Visiion</em> (a conversion-focused web experience). Each launched in <em>two weeks or less</em>.</p>
-      <p class="note"><b>What this does and doesn't show.</b> The two-week figure is a launch timeline, not a measured comparison with a pre-system baseline. The live sites have since changed, so they are not linked as evidence of the current design.</p>
-    </div>
+  <section class="wrap cs-sec cs-split" id="whitelabel" aria-labelledby="wl-h">
+    <div><p class="cs-k">White-label at speed</p><h2 id="wl-h">Four platforms, two weeks each.</h2></div>
+    <p class="cs-lede">The same system carried four white-label platforms: DIFX, DoshFX (FX trading, web and app), OFZA (dashboards and market views) and Visiion (a conversion-focused web experience). Each launched in two weeks or less.</p>
   </section>
 
-  <section class="wrap case-body" id="governance" aria-labelledby="gov-h">
-    <h2 id="gov-h">Governance and team</h2>
-    <div class="bodytext">
-      <p>I own the system and the developer handoff process, and lead a team of six designers who design with it. My role covers design direction, critique and design review across the product suite, which is where the system's standards are applied in practice.</p>
-      <p class="note"><b>Evidence note.</b> The contribution model, review steps, versioning and how breaking changes reach engineering are not yet documented here.</p>
-    </div>
+  <section class="wrap cs-sec cs-split" id="governance" aria-labelledby="gov-h">
+    <div><p class="cs-k">Governance and team</p><h2 id="gov-h">Six designers, one standard.</h2></div>
+    <p class="cs-lede">I own the system and the developer handoff, and lead a team of six designers who design with it. Design direction, critique and review across the product suite are where the system's standards are applied in practice.</p>
   </section>
 
-  <section class="wrap case-body" id="code" aria-labelledby="code-h">
-    <h2 id="code-h">Design to code</h2>
-    <div class="bodytext">
-      <p>The D24 system is confidential, so here are two systems you can inspect, both designed and built by me. They show how I structure tokens and components for engineering, not the D24 implementation.</p>
-      <h3>1. This website</h3>
+  <section class="wrap cs-sec" id="code" aria-labelledby="code-h">
+    <div class="cs-split"><div><p class="cs-k">Design to code</p><h2 id="code-h">Two systems you can inspect.</h2></div>
+    <p class="cs-lede">The D24 system is confidential, so here are two I designed and built myself. They show how I structure tokens and components for engineering, not the D24 implementation.</p></div>
+    <div class="cs-two">
+      <div class="cs-body"><p class="cs-k">01 · This website</p>
       <p>The portfolio runs on a small token layer: a primitive palette, semantic tokens that components use, and a <em>scope theme</em> that redefines the semantic layer for light sections. That is the same idea as a brand theme: components never reference a raw colour, so a section (or a brand) can be re-themed without touching them.</p>
 <pre class="codeblock" tabindex="0" aria-label="CSS excerpt from assets/site.css"><span class="c">/* primitives: the only place raw values live */</span>
 :root{ --black:#0A0A0A; --white:#FAFAF7; --g-300:#8F8F8F; --g-800:#1E1E1E; }
@@ -157,24 +141,19 @@
 <span class="c">/* a component only knows semantic names */</span>
 .tag{ border:1px solid var(--border-strong); color:var(--text); }</pre>
       <p class="codecap">From <code>assets/site.css</code>. Full documentation in the repository's DESIGN_SYSTEM.md.</p>
-      <h3>2. The Orfyx design system</h3>
-      <p>For my own marketplace product I documented a full system: one token contract across iOS, Android and web, atoms with every interactive state specified, 44px minimum targets, and status pills shared by pass, payment and occupancy states.</p>
-      <p><a class="tlink" href="/orfyx-design-system">Open the Orfyx design system and UI kit →</a></p>
+      </div>
+      <a class="cs-card" href="/orfyx-design-system"><p class="cs-k">02 · Orfyx</p><h3>The Orfyx design system</h3><p>One token contract across iOS, Android and web, atoms with every interactive state specified, 44px minimum targets, and status pills shared by pass, payment and occupancy states.</p><span class="cs-card-go">Open the design system and UI kit →</span></a>
     </div>
   </section>
 
-  <section class="wrap case-body" id="outcomes" aria-labelledby="out-h">
-    <h2 id="out-h">Outcomes</h2>
-    <div class="bodytext">
-      <h3>Verified deliverables</h3>
-      <ul class="bl">
-        <li>Five shipped platforms on one design system, across web and mobile.</li>
-        <li>Four white-label platforms, each launched in two weeks or less.</li>
-        <li>One handoff process and source of truth for 20+ engineers.</li>
-      </ul>
-      <h3>Not measured here</h3>
-      <p>Component reuse rates, delivery-time comparisons and adoption metrics have not been published. They are listed as required evidence and will be added only if they can be verified.</p>
+  <section class="wrap cs-sec" id="outcomes" aria-labelledby="out-h">
+    <p class="cs-k">Outcomes</p><h2 id="out-h" class="cs-h">What shipped.</h2>
+    <div class="cs-out">
+      <div><b>5</b><span>shipped platforms on one design system, across web and mobile</span></div>
+      <div><b>≤ 2 wks</b><span>to launch each of four white-label platforms</span></div>
+      <div><b>20+</b><span>engineers building from one handoff process and source of truth</span></div>
     </div>
+    <p class="cs-note">What I can share: the specific inconsistencies the system replaced, the contribution and versioning model, and reuse or delivery-time metrics aren't published. The two-week figure is a launch timeline, not a measured comparison. Evidence will be added only where it can be verified.</p>
   </section>
 
   <div class="wrap"><a class="cs-next" href="/work/brickbrief">
