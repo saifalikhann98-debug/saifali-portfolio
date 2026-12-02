@@ -1516,3 +1516,17 @@ div.cs-shots.wrap{margin-top:clamp(72px,10vw,140px)}
 .cs-body.dec{margin-top:clamp(32px,5vw,56px)}
 @media(max-width:900px){.cs-cons-3,.cs-shots-3,.cs-two{grid-template-columns:1fr}.cs-steps-3{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.cs-shots,.cs-steps-3{grid-template-columns:1fr}}
+.cs-two > *{min-width:0}
+.cs-two .codeblock{max-width:100%;overflow-x:auto}
+
+/* case study v2: phone fixes */
+@media(max-width:560px){
+  .cs-steps li:not(:last-child)::after{display:none}
+  .cs-steps li{gap:6px}
+  .cs-steps b{margin-top:12px}
+  .flow .step{min-height:0 !important;flex:none !important;padding:14px 16px !important}
+  .flow .arrow{padding:2px 0 !important;line-height:1}
+  .cs-next{display:flex;flex-direction:column;align-items:flex-start;min-height:0;gap:18px}
+  .cs-next img{position:static;width:100%;opacity:.9;transform:none !important}
+  .cs-next-t{font-size:2.4rem}
+}
