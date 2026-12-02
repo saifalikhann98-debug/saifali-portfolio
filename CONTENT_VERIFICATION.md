@@ -23,7 +23,7 @@ Status: ✅ consistent across site and CV · ⚠️ needs your confirmation · �
 | BitDelta Pro: 5,000+ instruments, copy trading, MetaTrader 5 | BitDelta | Old site (product marketing) | ⚠️ | Still current on bitdelta.pro? |
 | VIC Worldwide, Mar–Nov 2021, tourism product | Home experience | CV | ✅ | — |
 | Synclovis Systems, Mar 2020 – Mar 2021, interviews and usability testing | Home experience | CV | ✅ | — |
-| Crazydes Design Studio, Mar 2019 – Mar 2020, **UI Designer** | Home experience | CV said "UI Designer"; old site said "Junior UI Designer" | 🔁 ⚠️ | Which title is correct? Site now matches the CV. |
+| Crazydes Design Studio, Mar 2019 – Mar 2020, **UI Designer** | Home experience | CV said "UI Designer"; old site said "Junior UI Designer" | ✅ | Confirmed by you (2 Dec 2026): "UI Designer". |
 | BSc Game & Interactive Media Design, ICAT, 2016–2019 | Home experience | CV, old site | ✅ | — |
 | Independent product work "2025 – now" | Home experience | Inferred from case dates (Orfyx/Mizan "2025-26", BrickBrief "2026") | ⚠️ | Start year. |
 
@@ -62,6 +62,6 @@ Status: ✅ consistent across site and CV · ⚠️ needs your confirmation · �
 
 ## Profile statements to confirm
 
-- "Open to Senior and Lead Product Designer roles and selected freelance work." The old site said "full-time roles & freelance work". **Confirm "Senior and Lead".**
+- "Open to Senior and Lead Product Designer roles and selected freelance work." The old site said "full-time roles & freelance work". **Confirmed by you (2 Dec 2026).**
 - International remote availability is **not** stated anywhere. Add it only if true.
 - Phone number +971 52 354 8023 remains public on the homepage and CV.
