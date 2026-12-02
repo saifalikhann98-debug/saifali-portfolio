@@ -1359,3 +1359,4 @@ main:focus{outline:none}
 .bc-media.bc-cover::after{height:22%}
 .bc-ds .bc-media.bc-cover img{object-position:50% 40%}
 @media(prefers-reduced-motion:reduce){.cover:hover img,.bc:hover .bc-media.bc-cover img{transform:none}}
+.bc-bd .bc-media.bc-cover img{object-position:50% 15%}
