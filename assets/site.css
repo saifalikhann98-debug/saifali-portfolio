@@ -1087,3 +1087,15 @@ main:focus{outline:none}
 .themes{margin-bottom:var(--s-7)}
 .themes .shot{margin:0}
 .themes figcaption{font-family:var(--body);letter-spacing:0;font-size:.85rem}
+/* hero v3: original intro layout carrying the senior positioning */
+.intro .eyebrow{color:var(--g-600)}
+.intro-lead{font-size:clamp(1rem,1.25vw,1.15rem);line-height:1.6;color:var(--g-600);max-width:52ch}
+.c2 .cmail{margin-top:0;font-size:clamp(2.4rem,7vw,6rem);line-height:.95;letter-spacing:-.04em}
+/* cards come alive on hover */
+.fcard .fmedia{transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.fcard:hover .fmedia{transform:translateY(-6px);box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+.pc .fmedia{transition:transform .5s var(--ease)}
+.pc:hover .fmedia{transform:translateY(-4px)}
+.cap{transition:background .3s}
+.cap:hover{background:var(--surface-2)}
+@media(prefers-reduced-motion:reduce){.fcard:hover .fmedia,.pc:hover .fmedia{transform:none}}

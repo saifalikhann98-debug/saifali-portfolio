@@ -24,6 +24,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<!-- the greeting's non-Latin scripts, subset to just the glyphs it types (a few KB) -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400&amp;family=Noto+Sans+Devanagari:wght@400&amp;family=Noto+Sans+KR:wght@400&amp;family=Noto+Sans+JP:wght@400&amp;text=%D8%A7%D8%A8%D8%AD%D8%B1%D8%B3%D9%84%D9%85%E0%A4%A4%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%87%E0%A5%8D%E3%81%93%E3%81%A1%E3%81%AB%E3%81%AF%E3%82%93%E4%BD%A0%E5%A5%BD%EB%85%95%EC%84%B8%EC%95%88%EC%9A%94%ED%95%98&amp;display=swap" rel="stylesheet" />
 <link rel="preload" as="image" type="image/webp" imagesrcset="/img/03-saifali-khan-portrait-750.webp 750w, /img/03-saifali-khan-portrait.webp 1145w" imagesizes="(max-width:900px) 300px, 420px" fetchpriority="high" />
 <link rel="stylesheet" href="/assets/site.css" />
 <script src="/assets/site.js" defer></script>
@@ -67,31 +69,52 @@
 
 <main id="main" tabindex="-1">
 
-  <!-- 1. HERO: who, what, level, in ten seconds -->
-  <header class="light h2-hero">
-    <div class="wrap">
-      <div class="h2-grid">
-        <div>
-          <p class="eyebrow">Senior Product Designer · Fintech · Design Systems</p>
-          <h1 class="h2-title">I design complex products. <span>And build them.</span></h1>
-          <p class="h2-lead">I turn complex financial workflows into products people can trust, build the design systems that let a team ship them across brands, and take products from strategy to production through <b>design and code</b>.</p>
-          <div class="hero-cta">
-            <a class="btn btn-solid" href="#work">View selected work <span class="ar" aria-hidden="true">↓</span></a>
-            <a class="btn" href="/resume.pdf" download data-track="Resume download">Download CV <span class="ar" aria-hidden="true">↓</span></a>
-          </div>
+  <!-- 1. HERO -->
+  <header class="intro light" data-canvas data-canvas-auto=".intro-h" data-canvas-delay="2600">
+    <div class="intro-grid">
+      <div class="intro-text">
+        <p class="intro-hello" data-layer="text"><span class="tw" data-words='["Hello", "مرحبا", "नमस्ते", "Hola", "Bonjour", "Ciao", "こんにちは", "سلام", "Olá", "你好", "Hallo", "안녕하세요", "Kumusta"]' data-langs='["en", "ar", "hi ne", "es", "fr", "it", "ja", "fa ur", "pt", "zh", "de nl", "ko", "fil tl"]' data-hold-first="2400" data-hold="1600" data-delay="2800"><span class="vh">Hello</span><span class="tw-word" aria-hidden="true">Hello</span><span class="tw-caret" aria-hidden="true"></span></span></p>
+        <p class="eyebrow" data-layer="text">Senior Product Designer · Fintech · Design Systems</p>
+        <h1 class="intro-h" data-layer="text"><span class="ln"><span>I design complex <span class="ul">fintech products</span>, the <span class="ul">systems</span> behind them, and then I build them.</span></span></h1>
+        <p class="intro-lead" data-layer="text">Senior UI/UX Designer at D24 Fintech Group, leading a team of six designers on crypto and trading platforms used in 150+ countries. Product design through to production code.</p>
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="#work" data-layer>View selected work <span class="ar" aria-hidden="true">↓</span></a>
+          <a class="btn" href="/resume.pdf" download data-layer data-track="Resume download">Download CV <span class="ar" aria-hidden="true">↓</span></a>
         </div>
-        <figure class="h2-photo">
-          <picture><source type="image/webp" srcset="/img/03-saifali-khan-portrait-750.webp 750w, /img/03-saifali-khan-portrait.webp 1145w" sizes="(max-width:900px) 300px, 420px"><img src="/img/03-saifali-khan-portrait.jpg" alt="Portrait of Saifali Khan" decoding="async" fetchpriority="high" width="1145" height="1374"></picture>
-        </figure>
       </div>
-      <dl class="facts">
-        <div><dt>Now</dt><dd>Senior UI/UX Designer, D24 Fintech Group, since Nov 2021</dd></div>
-        <div><dt>Focus</dt><dd>Crypto exchanges, multi-asset trading, white-label fintech platforms</dd></div>
-        <div><dt>Practice</dt><dd>Product design, design systems, production frontend (React, HTML/CSS)</dd></div>
-        <div><dt>Based in</dt><dd>Dubai, UAE · GMT+4</dd></div>
-      </dl>
+      <figure class="intro-photo">
+        <picture><source type="image/webp" srcset="/img/03-saifali-khan-portrait-750.webp 750w, /img/03-saifali-khan-portrait.webp 1145w" sizes="(max-width:860px) 100vw, 50vw"><img src="/img/03-saifali-khan-portrait.jpg" alt="Portrait of Saifali Khan, product designer in Dubai" decoding="async" fetchpriority="high" width="1145" height="1374"></picture>
+      </figure>
+    </div>
+    <div class="skills">
+      <div class="skills-track"><div><span>Fintech UX</span><span>Trading platforms</span><span>Design systems</span><span>Multi-brand theming</span><span>KYC &amp; onboarding</span><span>Design leadership</span><span>Design review</span><span>Product strategy</span><span>Interaction design</span><span>Prototyping</span><span>React</span><span>Production frontend</span></div><div aria-hidden="true"><span>Fintech UX</span><span>Trading platforms</span><span>Design systems</span><span>Multi-brand theming</span><span>KYC &amp; onboarding</span><span>Design leadership</span><span>Design review</span><span>Product strategy</span><span>Interaction design</span><span>Prototyping</span><span>React</span><span>Production frontend</span></div></div>
     </div>
   </header>
+
+  <!-- MANIFESTO -->
+  <section class="band ink manifesto" aria-label="Approach" data-canvas data-canvas-auto=".giant .tw" data-canvas-delay="1300" data-canvas-hold="6500">
+    <div class="wrap">
+      <div class="hero-top">
+        <span data-layer="text">The approach</span>
+        <span data-layer="text">Figma → working code</span>
+      </div>
+      <p class="giant reveal" role="heading" aria-level="2">
+        <span class="ln" data-layer="text"><span>Designs it.</span></span>
+        <span class="ln" data-layer="text"><span class="thin">Then builds<span class="solid" aria-hidden="true">Then builds</span></span></span>
+        <span class="ln" data-layer="text"><span class="tw" data-words='["it.", "BitDelta.", "BrickBrief.", "Orfyx.", "Mizan."]' data-hold-first="3600" data-hold="1900"><span class="vh">it.</span><span class="tw-word" aria-hidden="true">it.</span><span class="tw-caret" aria-hidden="true"></span></span></span>
+      </p>
+      <p class="manifesto-sub reveal" data-layer="text">Most designers hand off a prototype and wait. I keep going until it's <span class="hl">real</span>: built, tested, and in someone's hands.</p>
+    </div>
+  </section>
+
+  <div class="ink">
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span class="item">Design</span><span class="item out">Build</span><span class="item">Ship</span><span class="item out">Repeat</span>
+        <span class="item">Design</span><span class="item out">Build</span><span class="item">Ship</span><span class="item out">Repeat</span>
+      </div>
+    </div>
+  </div>
 
   <!-- AT A GLANCE -->
   <section class="band light" id="glance" data-canvas>
@@ -160,15 +183,15 @@
   </section>
 
   <!-- 3. SELECTED WORK -->
-  <section class="ink" id="work" aria-labelledby="work-h" style="padding:var(--section) 0">
+  <section class="ink" id="work" data-canvas aria-labelledby="work-h" style="padding:var(--section) 0">
     <div class="wrap">
-      <div class="sh">
-        <div><p class="eyebrow">Selected work</p><h2 id="work-h">Regulated fintech first, then the products I build myself.</h2></div>
+      <div class="sh reveal">
+        <div><p class="eyebrow">Selected work</p><h2 id="work-h" data-layer="text">Regulated fintech first, then the products I build myself.</h2></div>
         <p>Three flagship case studies. Each one opens with a 30-second summary, then the problem, the decisions and the trade-offs behind them.</p>
       </div>
 
       <div class="flag">
-        <article class="fcard">
+        <article class="fcard reveal" data-layer>
           <a class="fmedia" href="/work/bitdelta" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/img/16-bitdelta-web-home-750.webp 750w, /img/16-bitdelta-web-home.webp 1500w" sizes="(max-width:900px) 92vw, 700px"><img src="/img/16-bitdelta-web-home.jpg" alt="" loading="lazy" decoding="async" width="1500" height="740"></picture></a>
           <div class="fbody">
             <p class="eyebrow"><span>01 · Fintech · In-house</span><span class="tag tag-pro">Professional</span></p>
@@ -184,7 +207,7 @@
           </div>
         </article>
 
-        <article class="fcard">
+        <article class="fcard reveal" data-layer>
           <a class="fmedia trio" href="/work/design-system" tabindex="-1" aria-hidden="true"><img src="/img/17-bitdelta-pro-web-home-750.webp" alt="" loading="lazy" decoding="async" width="750" height="370"><img src="/img/18-bitdelta-india-web-home-750.webp" alt="" loading="lazy" decoding="async" width="750" height="370"></a>
           <div class="fbody">
             <p class="eyebrow"><span>02 · Design system · In-house</span><span class="tag tag-pro">Professional</span></p>
@@ -200,7 +223,7 @@
           </div>
         </article>
 
-        <article class="fcard">
+        <article class="fcard reveal" data-layer>
           <a class="fmedia" href="/work/brickbrief" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/img/23-brickbrief-area-report-letterhead-750.webp 750w, /img/23-brickbrief-area-report-letterhead.webp 1500w" sizes="(max-width:900px) 92vw, 700px"><img src="/img/23-brickbrief-area-report-letterhead.jpg" alt="" loading="lazy" decoding="async" width="1500" height="772"></picture></a>
           <div class="fbody">
             <p class="eyebrow"><span>03 · Product strategy · Independent</span><span class="tag tag-early">Live · early access</span></p>
@@ -218,13 +241,13 @@
       </div>
 
       <div class="more" aria-label="More case studies">
-        <article class="pc">
+        <article class="pc reveal" data-layer>
           <a class="fmedia" href="/work/orfyx" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/img/05-orfyx-home-find-a-verified-gym-request-a-pas-750.webp"><img src="/img/05-orfyx-home-find-a-verified-gym-request-a-pas.jpg" alt="" loading="lazy" decoding="async" width="1500" height="772"></picture></a>
           <p class="eyebrow">04 · Two-sided marketplace · Independent</p>
           <h4><a href="/work/orfyx">Orfyx: a fitness-pass marketplace, both sides of the door</a></h4>
           <p>Member app, owner app and web for gym discovery, passes and QR entry, designed and built end to end with a documented design system.</p>
         </article>
-        <article class="pc">
+        <article class="pc reveal" data-layer>
           <a class="fmedia" href="/work/mizan" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/img/09-mizan-services-checker-advertised-vs-paid-750.webp"><img src="/img/09-mizan-services-checker-advertised-vs-paid.jpg" alt="" loading="lazy" decoding="async" width="1500" height="772"></picture></a>
           <p class="eyebrow">05 · Data transparency · Independent</p>
           <h4><a href="/work/mizan">Mizan: showing how much a price can be trusted</a></h4>
@@ -244,20 +267,20 @@
   </section>
 
   <!-- 4. WHAT I BRING -->
-  <section class="light" id="approach" aria-labelledby="bring-h" style="padding:var(--section) 0">
+  <section class="light" id="approach" data-canvas aria-labelledby="bring-h" style="padding:var(--section) 0">
     <div class="wrap">
-      <div class="sh">
-        <div><p class="eyebrow">What I bring to a team</p><h2 id="bring-h">Four things, each with evidence.</h2></div>
+      <div class="sh reveal">
+        <div><p class="eyebrow">What I bring to a team</p><h2 id="bring-h" data-layer="text">Four things, each with evidence.</h2></div>
         <p>Each one links to the case study where you can see it in practice.</p>
       </div>
       <div class="caps">
-        <div class="cap"><span class="k">01</span><h3>Product strategy</h3><p>Framing the problem before the screens: what to build, what to leave out, and which risk to remove first.</p>
+        <div class="cap reveal" data-layer><span class="k">01</span><h3>Product strategy</h3><p>Framing the problem before the screens: what to build, what to leave out, and which risk to remove first.</p>
           <ul><li><a href="/work/brickbrief#scope">BrickBrief: MVP scope and what was left out</a></li><li><a href="/work/orfyx#decisions">Orfyx: verification before volume</a></li></ul></div>
-        <div class="cap"><span class="k">02</span><h3>Complex product design</h3><p>Financial workflows, trading interfaces and dense data, with the failure states designed as carefully as the happy path.</p>
+        <div class="cap reveal" data-layer><span class="k">02</span><h3>Complex product design</h3><p>Financial workflows, trading interfaces and dense data, with the failure states designed as carefully as the happy path.</p>
           <ul><li><a href="/work/bitdelta#money-in">BitDelta: money-in flows</a></li><li><a href="/work/mizan#states">Mizan: designing for thin data</a></li></ul></div>
-        <div class="cap"><span class="k">03</span><h3>Design systems and leadership</h3><p>A system many brands and engineers ship from, and a team of six designers working to one standard.</p>
+        <div class="cap reveal" data-layer><span class="k">03</span><h3>Design systems and leadership</h3><p>A system many brands and engineers ship from, and a team of six designers working to one standard.</p>
           <ul><li><a href="/work/design-system">Multi-brand design system</a></li><li><a href="#experience">Leadership at D24</a></li></ul></div>
-        <div class="cap"><span class="k">04</span><h3>Design engineering</h3><p>I prototype and ship in React and HTML/CSS, so feasibility is settled early and nothing is lost in handoff.</p>
+        <div class="cap reveal" data-layer><span class="k">04</span><h3>Design engineering</h3><p>I prototype and ship in React and HTML/CSS, so feasibility is settled early and nothing is lost in handoff.</p>
           <ul><li><a href="/work/design-system#code">Design to code, shown in code</a></li><li><a href="/work/orfyx#build">Orfyx: designed and built</a></li></ul></div>
       </div>
 
@@ -274,13 +297,13 @@
   </section>
 
   <!-- 5. EXPERIENCE AND LEADERSHIP -->
-  <section class="light" id="experience" aria-labelledby="exp-h" style="padding:0 0 var(--section)">
+  <section class="light" id="experience" data-canvas aria-labelledby="exp-h" style="padding:0 0 var(--section)">
     <div class="wrap">
-      <div class="sh">
-        <div><p class="eyebrow">Experience and leadership</p><h2 id="exp-h">From agency UI to leading fintech design.</h2></div>
+      <div class="sh reveal">
+        <div><p class="eyebrow">Experience and leadership</p><h2 id="exp-h" data-layer="text">From agency UI to leading fintech design.</h2></div>
         <p>The full history is in the <a class="tlink" href="/resume.pdf" download data-track="Resume download">CV (PDF)</a>.</p>
       </div>
-      <ol class="tl" reversed>
+      <ol class="tl reveal" reversed>
         <li><span class="when">Nov 2021 – now<br>Dubai, UAE</span>
           <div><h3>Senior UI/UX Designer <span>· D24 Fintech Group</span></h3>
             <p>Joined as DIFX Technology. Design for the group's crypto and trading platforms: BitDelta, BitDelta Pro, BitDelta India and the white-label platforms built on them.</p>
@@ -309,7 +332,7 @@
   </section>
 
   <!-- 6. ABOUT -->
-  <section class="ink" id="about" aria-labelledby="about-h" style="padding:var(--section) 0">
+  <section class="ink" id="about" data-canvas aria-labelledby="about-h" style="padding:var(--section) 0">
     <div class="wrap cols2">
       <div><p class="eyebrow">About</p><h2 id="about-h" class="h-sec">Fintech designer, comfortable in the codebase.</h2></div>
       <div class="prose">
@@ -321,10 +344,10 @@
   </section>
 
   <!-- 7. CONTACT -->
-  <section class="ink c2" id="contact" aria-labelledby="contact-h" style="padding:var(--section) 0;border-top:1px solid var(--g-800)">
+  <section class="ink c2" id="contact" data-canvas aria-labelledby="contact-h" style="padding:var(--section) 0;border-top:1px solid var(--g-800)">
     <div class="wrap">
       <p class="eyebrow">Contact</p>
-      <h2 id="contact-h" style="margin-top:var(--s-4)">Building a complex product? Let's talk.</h2>
+      <h2 id="contact-h" style="margin-top:var(--s-4)"><a class="cmail" href="mailto:Saifalikhann98@gmail.com" data-layer="text" data-track="Contact click">Building something complex?<br><span class="out">Let's talk.</span></a></h2>
       <p class="lead">Open to Senior and Lead Product Designer roles and selected freelance work. Based in Dubai.</p>
       <div class="clinks">
         <a class="clink" href="mailto:Saifalikhann98@gmail.com" data-track="Contact click">Saifalikhann98@gmail.com</a>
