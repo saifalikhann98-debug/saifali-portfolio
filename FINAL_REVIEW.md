@@ -63,7 +63,7 @@ Scores are for **evidence visible on the site**, not your actual ability. A rede
 2. **Answer L1** (line management or not) and adjust the wording everywhere it appears.
 3. **Remove dead CSS/JS** for the removed homepage sections (bento, marquees, process walkthrough, greeting, custom cursor): roughly 20–25 KB unminified. Not done this round, to keep the change reviewable.
 4. **Regenerate `resume.pdf`** if you change any title or claim (see `cv/README.md`). Titles already match; the availability line differs ("full-time roles and freelance" vs "Senior and Lead roles").
-5. **Update `og.png`** to the new positioning ("Senior Product Designer · Fintech · Design Systems").
+5. **Update `og-v2.png`** to the new positioning ("Senior Product Designer · Fintech · Design Systems").
 6. **Enable Vercel Web Analytics** (and custom events, if your plan supports them) to see the new `data-track` events.
 7. **Fix contrast on `/orfyx-design-system`** swatch labels.
 8. **Typed content model:** the brief suggested typed project data. Not done: the site has no build step, and rendering case studies from JSON on the client would hurt SEO and no-JS reading. If the portfolio grows past ~8 case studies, move to a static generator (Astro or Eleventy) with a typed collection.

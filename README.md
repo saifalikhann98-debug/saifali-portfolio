@@ -15,7 +15,7 @@ Plain static site — hand-written HTML, CSS and JS. No build step, no dependenc
 | `assets/site.js` | Shared behaviour: scroll reveal, interactions, view transitions |
 | `img/` | Screenshots and portrait — each `NAME.jpg` has `NAME.webp` + a half-size WebP |
 | `404.html` | Not-found page (Vercel serves it automatically) |
-| `og.png` | 1200×630 social share card |
+| `og-v2.png` | 1200×630 social share card |
 | `resume.pdf` | Résumé, generated from `cv/cv.html` (see `cv/README.md`) |
 | `tools/webp.py` | Makes the WebP copies for new images |
 
