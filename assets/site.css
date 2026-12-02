@@ -1099,3 +1099,104 @@ main:focus{outline:none}
 .cap{transition:background .3s}
 .cap:hover{background:var(--surface-2)}
 @media(prefers-reduced-motion:reduce){.fcard:hover .fmedia,.pc:hover .fmedia{transform:none}}
+
+/* =====================================================================
+   v3 HOME (work → bottom) and CASE STUDY interactions
+   ===================================================================== */
+/* flagship: giant outlined index behind each card, 3D tilt on the image */
+.fcard{padding-top:clamp(20px,3vw,40px)}
+.fnum{position:absolute;top:-.32em;right:0;z-index:0;pointer-events:none;font:800 clamp(6rem,16vw,15rem)/1 var(--display);
+  letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px rgba(250,250,247,.14);transition:-webkit-text-stroke-color .5s}
+.fcard:nth-child(even) .fnum{right:auto;left:0}
+.fcard:hover .fnum{-webkit-text-stroke-color:rgba(250,250,247,.4)}
+.fcard .fbody,.fcard .fmedia{position:relative;z-index:1}
+.tilt{transform-style:preserve-3d;will-change:transform}
+.fcard:hover .fmedia.tilt{box-shadow:0 40px 80px -30px rgba(0,0,0,.9),0 0 0 1px rgba(250,250,247,.15)}
+.fbody h3 a{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .5s var(--ease)}
+.fcard:hover .fbody h3 a{background-size:100% 2px}
+
+/* rows: the original invert-on-hover list, now for secondary work */
+.wrow .go .ar{display:inline-block}
+
+/* ticker between sections */
+.ticker{border-top:1px solid var(--g-800)}
+
+/* capability tiles: invert on hover, big number */
+#approach .cap{position:relative;overflow:hidden;transition:color .35s}
+#approach .cap::before{content:"";position:absolute;inset:0;background:var(--black);transform:translateY(101%);transition:transform .5s var(--ease);z-index:0}
+#approach .cap > *{position:relative;z-index:1}
+#approach .cap:hover{color:var(--white);background:none}
+#approach .cap:hover::before{transform:none}
+#approach .cap:hover p,#approach .cap:hover .cap-n{color:var(--g-200)}
+#approach .cap:hover a{color:var(--white)}
+.cap-n{font:800 clamp(2.6rem,4vw,3.6rem)/1 var(--display) !important;letter-spacing:-.04em;color:transparent !important;
+  -webkit-text-stroke:1.2px var(--g-400)}
+#approach .cap:hover .cap-n{-webkit-text-stroke-color:var(--white)}
+#approach .cap{padding-left:var(--s-5) !important;padding-right:var(--s-5)}
+#approach .cap:first-child{border-left:0}
+
+/* principles: number + slide on hover */
+.principles{counter-reset:pr}
+.principles li{counter-increment:pr;position:relative;transition:padding .4s var(--ease)}
+.principles li::before{content:counter(pr,decimal-leading-zero);position:absolute;left:0;top:var(--s-5);font:500 .72rem/1 var(--mono);color:var(--g-400);opacity:0;transition:opacity .3s}
+.principles li:hover{padding-left:40px}
+.principles li:hover::before{opacity:1}
+
+/* experience: rows fill on hover, like the work list */
+.tl > li{position:relative;transition:padding .4s var(--ease)}
+.tl > li::before{content:"";position:absolute;inset:0;background:var(--g-100);transform:scaleY(0);transform-origin:bottom;transition:transform .45s var(--ease);z-index:0}
+.tl > li > *{position:relative;z-index:1}
+.tl > li:hover::before{transform:none}
+.tl > li:hover{padding-left:var(--s-4);padding-right:var(--s-4)}
+.tl > li:first-child h3::after{content:"Current";margin-left:10px;vertical-align:middle;font:500 .62rem/1 var(--mono);letter-spacing:.1em;
+  text-transform:uppercase;padding:5px 8px;border-radius:999px;background:var(--black);color:var(--white)}
+
+/* about: highlighted statement */
+.about-q{font-size:clamp(2rem,4.4vw,3.6rem) !important;line-height:1.02 !important;letter-spacing:-.035em}
+.about-q .hl,.case-pull .hl{background:var(--white);color:var(--black);padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+@media(prefers-reduced-motion:reduce){
+  .tilt{transform:none !important}
+  .principles li:hover,.tl > li:hover{padding-left:0;padding-right:0}
+}
+
+/* ---------------- CASE STUDIES ---------------- */
+/* numbered chapters with a giant outlined counter */
+.case{counter-reset:ch}
+.case-body{counter-increment:ch;position:relative}
+.case-body > h2{position:relative;align-self:start}
+@media(min-width:821px){.case-body > h2{position:sticky;top:110px}}
+.case-body > h2::before{content:counter(ch,decimal-leading-zero);display:block;margin-bottom:14px;
+  font:800 clamp(3rem,5.6vw,5rem)/.9 var(--display);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.2px var(--g-600);transition:-webkit-text-stroke-color .4s}
+.case-body:hover > h2::before{-webkit-text-stroke-color:var(--white)}
+
+/* executive summary as a paper card */
+.exec{background:var(--white);color:var(--black);border:0;box-shadow:0 30px 80px -40px rgba(0,0,0,.9)}
+.exec > div{border-color:var(--g-100) !important;transition:background .25s}
+.exec > div:hover{background:#F1F1EC}
+.exec dt{color:var(--g-600)}
+.exec dd{color:var(--black)}
+
+/* contents pills fill on hover; the case title fills under the pointer like the manifesto */
+.toc a{transition:background .2s,color .2s,border-color .2s}
+
+/* screenshots lift, decision cards invert */
+.shot img{transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.shot:hover img{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.dec article,.split > div,.layers .ly,.states .s,.flow .step{transition:background .3s,color .3s,border-color .3s,transform .3s var(--ease)}
+.dec article:hover,.split > div:hover{background:var(--white);color:var(--black);border-color:var(--white)}
+.dec article:hover h3,.split > div:hover h3{color:var(--black)}
+.dec article:hover dd,.dec article:hover dt,.split > div:hover li{color:var(--g-600)}
+.split > div:hover .tag{color:var(--black);border-color:var(--g-600)}
+.layers .ly:hover,.states .s:hover,.flow .step:hover{border-color:var(--white);transform:translateY(-3px)}
+.note{transition:border-left-width .3s}
+.note:hover{border-left-width:8px}
+
+/* next / previous: big and inviting */
+.case-nav a{position:relative;overflow:hidden}
+.case-nav .n{transition:letter-spacing .5s var(--ease)}
+.case-nav a:hover .n{letter-spacing:.01em}
+
+@media(prefers-reduced-motion:reduce){.shot:hover img,.layers .ly:hover,.states .s:hover,.flow .step:hover{transform:none}}
+.fnum{top:-.62em;font-size:clamp(5rem,12vw,11rem);-webkit-text-stroke-color:rgba(250,250,247,.1)}
+.fcard{padding-top:clamp(56px,8vw,110px)}

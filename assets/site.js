@@ -627,6 +627,18 @@ if (finePointer) {
   addEventListener('pointerup', () => cur.classList.remove('press'));
 }
 
+// ---- project images tilt toward the pointer (mouse only) ----
+if (finePointer && !reduce) {
+  document.querySelectorAll('.tilt').forEach(el => {
+    el.addEventListener('pointermove', e => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      el.style.transform = `perspective(900px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-6px)`;
+    });
+    el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+  });
+}
+
 // ---- small-screen menu ----
 // Below 860px the five links fold into a disclosure. Escape or choosing a link closes it.
 const menuBtn = document.querySelector('.menu-btn');
