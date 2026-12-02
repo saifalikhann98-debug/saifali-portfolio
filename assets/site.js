@@ -676,3 +676,14 @@ addEventListener('pageswap', e => {
 addEventListener('pageshow', e => {
   if (e.persisted) document.querySelectorAll('.wrow h3, .case-title').forEach(el => { el.style.viewTransitionName = ''; });
 });
+
+// case study v2: highlight the current section in the sticky menu
+(() => {
+  const links = [...document.querySelectorAll('.cs-toc a')];
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-40% 0px -55% 0px' });
+  links.forEach(a => { const t = document.querySelector(a.getAttribute('href')); if (t) io.observe(t); });
+})();
