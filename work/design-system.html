@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Multi-brand Fintech Design System Case Study | Saifali Khan</title>
+<meta name="description" content="How Saifali Khan built and runs the design system behind BitDelta, BitDelta Pro, BitDelta India and four white-label trading platforms: one core, re-themed per brand, used by 20+ engineers." />
+<meta name="theme-color" content="#0A0A0A" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230A0A0A'/%3E%3Ctext x='50' y='54' font-family='Arial,Helvetica,sans-serif' font-size='46' font-weight='800' fill='%23FAFAF7' text-anchor='middle' dominant-baseline='middle'%3ESK%3C/text%3E%3C/svg%3E" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://saifalikhan.vercel.app/work/design-system" />
+<link rel="canonical" href="https://saifalikhan.vercel.app/work/design-system" />
+<meta property="og:site_name" content="Saifali Khan" />
+<meta property="og:title" content="Design System Case Study: one language across a multi-brand fintech ecosystem" />
+<meta property="og:description" content="One core, re-themed per brand: the system behind three trading products and four white-label platforms." />
+<meta property="og:image" content="https://saifalikhan.vercel.app/img/17-bitdelta-pro-web-home.jpg" />
+<meta property="og:image:width" content="1500" />
+<meta property="og:image:height" content="740" />
+<meta property="og:locale" content="en_GB" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Design System Case Study | Saifali Khan" />
+<meta name="twitter:description" content="One core, re-themed per brand: the system behind three trading products and four white-label platforms." />
+<meta name="twitter:image" content="https://saifalikhan.vercel.app/img/17-bitdelta-pro-web-home.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/site.css" />
+<script src="/assets/site.js" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="page-work">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav aria-label="Primary">
+  <a class="brand" href="/">Saifali Khan</a>
+  <div class="nav-r">
+    <span class="m">Dubai, GMT+4</span>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
+      <a href="/#work">Work</a><a href="/#about">About</a><a href="/#approach">Approach</a><a href="/#contact">Contact</a><a href="/resume.pdf" download data-track="Resume download">Resume</a>
+      <a class="nav-cta" href="mailto:Saifalikhann98@gmail.com" data-track="Contact click">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+<article id="case-design-system" class="case ink">
+  <div class="wrap case-hero">
+    <a class="back" href="/#work"><span class="ar" aria-hidden="true">←</span>&nbsp; All work</a>
+    <div class="case-eyebrow">
+      <span>02 / Design system, in-house at D24</span><span><b>2021 – now</b></span><span>Web, iOS, Android</span>
+    </div>
+    <h1 class="case-title">Design System</h1>
+    <p class="case-sub">Scaling one design language across a multi-brand fintech ecosystem: three trading products and four white-label platforms, built from one core and re-themed per brand.</p>
+    <div class="tags"><span class="tag tag-pro">Professional</span><span class="tag tag-live">In production</span><span class="tag">Confidential details withheld</span></div>
+
+    <dl class="exec" aria-label="Executive summary">
+      <div class="wide"><dt>Problem</dt><dd>Several trading products and brands, each with its own audience, rules and look, shipped by one engineering organisation, with white-label partners who needed to launch fast.</dd></div>
+      <div class="wide"><dt>Approach</dt><dd>One shared core of components and patterns, with brand themes on top, and a developer handoff process so engineering builds from a single source of truth.</dd></div>
+      <div><dt>Role</dt><dd>Built and own the system and the handoff process</dd></div>
+      <div><dt>Team</dt><dd>Team of six designers; 20+ engineers build from the system</dd></div>
+      <div><dt>Timeline</dt><dd>Nov 2021 – now</dd></div>
+      <div><dt>Platforms</dt><dd>Web, iOS, Android; light and dark themes</dd></div>
+      <div class="wide"><dt>Scope</dt><dd>Tokens, components, patterns and the design-to-engineering handoff for BitDelta, BitDelta Pro, BitDelta India, DIFX, DoshFX, OFZA and Visiion</dd></div>
+      <div class="wide"><dt>Verified deliverable</dt><dd>Five shipped platforms on one system; each white-label platform launched in two weeks or less</dd></div>
+    </dl>
+
+    <div class="toc" role="navigation" aria-label="On this page"><span class="eyebrow">On this page</span><a href="#context">Context</a><a href="#problem">Problem</a><a href="#architecture">Architecture</a><a href="#themes">Brand themes</a><a href="#whitelabel">White-label</a><a href="#governance">Governance</a><a href="#code">Design to code</a><a href="#outcomes">Outcomes</a></div>
+  </div>
+
+  <section class="wrap case-body" id="context" aria-labelledby="context-h">
+    <h2 id="context-h">Context</h2>
+    <div class="bodytext">
+      <p>D24 Fintech Group runs a family of trading products. <em>BitDelta</em> is the crypto exchange. <em>BitDelta Pro</em> offers CFDs across forex, equities, indices, commodities and crypto. <em>BitDelta India</em> is an INR-native exchange for the Indian market. Around them sit white-label platforms (DIFX, DoshFX, OFZA and Visiion) built on the same technology for other brands.</p>
+      <p>Each product has its own audience, rules and brand. They share one engineering organisation, and the group's platforms together serve 400K+ verified users across 150+ countries (a company figure, not one I attribute to the design system).</p>
+    </div>
+  </section>
+
+  <section class="wrap case-body" id="problem" aria-labelledby="problem-h">
+    <h2 id="problem-h">The problem</h2>
+    <div class="bodytext">
+      <p>Without a shared system, every new brand would mean redesigning the same financial screens (balances, markets, deposits, verification) and every engineering team rebuilding them. Two constraints made that untenable:</p>
+      <ul class="bl">
+        <li><b>Brand distinctness.</b> White-label partners needed a product that looked like theirs, not a recoloured BitDelta.</li>
+        <li><b>Speed.</b> White-label platforms had to launch in weeks, not quarters.</li>
+        <li><b>Consistency of financial patterns.</b> The way a balance, a fee or a verification step is shown should read the same way on every brand.</li>
+      </ul>
+      <p class="note"><b>Evidence note.</b> The specific inconsistencies the system replaced, and their cost, are not documented on this page yet. They are listed as required evidence rather than reconstructed from memory.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-body" id="architecture" aria-labelledby="arch-h">
+    <h2 id="arch-h">Architecture</h2>
+    <div class="bodytext">
+      <p>The system separates what must stay the same from what each brand can change. The layers below are the ones visible in the shipped products. Token names and component inventories are internal and not reproduced here.</p>
+      <div class="layers" style="margin-top:var(--s-5)">
+        <div class="ly var"><span class="k">Product layer</span><div><div class="t">Market-specific features</div><div class="d">For example INR-native flows in BitDelta India and multi-asset instruments in BitDelta Pro. Built from shared components; not shared back unless reusable.</div></div></div>
+        <div class="ly var"><span class="k">Brand theme</span><div><div class="t">Colour, logo, light or dark</div><div class="d">What changes per brand. BitDelta ships dark, BitDelta Pro light, BitDelta India in its own brand, on the same layouts.</div></div></div>
+        <div class="ly"><span class="k">Shared core</span><div><div class="t">Components and patterns</div><div class="d">What never changes per brand: layouts and financial patterns such as the balance-first home screen.</div></div></div>
+        <div class="ly"><span class="k">Handoff</span><div><div class="t">Single source of truth for engineering</div><div class="d">The developer handoff process I own, so 20+ engineers build from the same specification.</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap case-body" id="themes" aria-labelledby="themes-h">
+    <h2 id="themes-h">One pattern, three brands</h2>
+    <div class="bodytext">
+      <p>The clearest public evidence of the system is the same <em>balance-first home pattern</em> shipping in three brands. The structure is identical; the theme is not.</p>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="themes">
+      <figure class="shot"><picture><source type="image/webp" srcset="/img/16-bitdelta-web-home-750.webp 750w, /img/16-bitdelta-web-home.webp 1500w" sizes="(max-width:820px) 92vw, 400px"><img src="/img/16-bitdelta-web-home.jpg" alt="bitdelta.com homepage with the BitDelta app home screen on a dark theme" loading="lazy" decoding="async" width="1500" height="740"></picture><figcaption><b>BitDelta</b>Crypto exchange. Dark brand theme.</figcaption></figure>
+      <figure class="shot"><picture><source type="image/webp" srcset="/img/17-bitdelta-pro-web-home-750.webp 750w, /img/17-bitdelta-pro-web-home.webp 1500w" sizes="(max-width:820px) 92vw, 400px"><img src="/img/17-bitdelta-pro-web-home.jpg" alt="bitdelta.pro homepage with the BitDelta Pro app home screen on a light theme" loading="lazy" decoding="async" width="1500" height="740"></picture><figcaption><b>BitDelta Pro</b>Multi-asset CFDs. Same home, light theme.</figcaption></figure>
+      <figure class="shot"><picture><source type="image/webp" srcset="/img/18-bitdelta-india-web-home-750.webp 750w, /img/18-bitdelta-india-web-home.webp 1500w" sizes="(max-width:820px) 92vw, 400px"><img src="/img/18-bitdelta-india-web-home.jpg" alt="bitdelta.in homepage with the BitDelta India app" loading="lazy" decoding="async" width="1500" height="740"></picture><figcaption><b>BitDelta India</b>INR-native exchange. Same home, India brand.</figcaption></figure>
+    </div>
+  </div>
+
+  <section class="wrap case-body" id="whitelabel" aria-labelledby="wl-h">
+    <h2 id="wl-h">White-label at speed</h2>
+    <div class="bodytext">
+      <p>The same system carried four white-label platforms: <em>DIFX</em>, <em>DoshFX</em> (FX trading, web and mobile app), <em>OFZA</em> (dashboards and market views) and <em>Visiion</em> (a conversion-focused web experience). Each launched in <em>two weeks or less</em>.</p>
+      <p class="note"><b>What this does and doesn't show.</b> The two-week figure is a launch timeline, not a measured comparison with a pre-system baseline. The live sites have since changed, so they are not linked as evidence of the current design.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-body" id="governance" aria-labelledby="gov-h">
+    <h2 id="gov-h">Governance and team</h2>
+    <div class="bodytext">
+      <p>I own the system and the developer handoff process, and lead a team of six designers who design with it. My role covers design direction, critique and design review across the product suite, which is where the system's standards are applied in practice.</p>
+      <p class="note"><b>Evidence note.</b> The contribution model, review steps, versioning and how breaking changes reach engineering are not yet documented here.</p>
+    </div>
+  </section>
+
+  <section class="wrap case-body" id="code" aria-labelledby="code-h">
+    <h2 id="code-h">Design to code</h2>
+    <div class="bodytext">
+      <p>The D24 system is confidential, so here are two systems you can inspect, both designed and built by me. They show how I structure tokens and components for engineering, not the D24 implementation.</p>
+      <h3>1. This website</h3>
+      <p>The portfolio runs on a small token layer: a primitive palette, semantic tokens that components use, and a <em>scope theme</em> that redefines the semantic layer for light sections. That is the same idea as a brand theme: components never reference a raw colour, so a section (or a brand) can be re-themed without touching them.</p>
+<pre class="codeblock" tabindex="0" aria-label="CSS excerpt from assets/site.css"><span class="c">/* primitives: the only place raw values live */</span>
+:root{ --black:#0A0A0A; --white:#FAFAF7; --g-300:#8F8F8F; --g-800:#1E1E1E; }
+
+<span class="c">/* semantic: what components are allowed to use */</span>
+:root{ <span class="t">--text</span>:var(--white); <span class="t">--text-muted</span>:var(--g-300);
+       <span class="t">--border</span>:var(--g-800); <span class="t">--accent</span>:var(--white); }
+
+<span class="c">/* scope theme: re-points the semantic layer, components unchanged */</span>
+.light{ <span class="t">--text</span>:var(--black); <span class="t">--text-muted</span>:var(--g-600);
+        <span class="t">--border</span>:var(--g-100); <span class="t">--accent</span>:var(--black); }
+
+<span class="c">/* a component only knows semantic names */</span>
+.tag{ border:1px solid var(--border-strong); color:var(--text); }</pre>
+      <p class="codecap">From <code>assets/site.css</code>. Full documentation in the repository's DESIGN_SYSTEM.md.</p>
+      <h3>2. The Orfyx design system</h3>
+      <p>For my own marketplace product I documented a full system: one token contract across iOS, Android and web, atoms with every interactive state specified, 44px minimum targets, and status pills shared by pass, payment and occupancy states.</p>
+      <p><a class="tlink" href="/orfyx-design-system">Open the Orfyx design system and UI kit →</a></p>
+    </div>
+  </section>
+
+  <section class="wrap case-body" id="outcomes" aria-labelledby="out-h">
+    <h2 id="out-h">Outcomes</h2>
+    <div class="bodytext">
+      <h3>Verified deliverables</h3>
+      <ul class="bl">
+        <li>Five shipped platforms on one design system, across web and mobile.</li>
+        <li>Four white-label platforms, each launched in two weeks or less.</li>
+        <li>One handoff process and source of truth for 20+ engineers.</li>
+      </ul>
+      <h3>Not measured here</h3>
+      <p>Component reuse rates, delivery-time comparisons and adoption metrics have not been published. They are listed as required evidence and will be added only if they can be verified.</p>
+    </div>
+  </section>
+
+  <div class="case-nav" role="navigation" aria-label="More case studies">
+    <a href="/work/bitdelta"><div class="k">Prev</div><div class="n">BitDelta</div></a>
+    <a href="/work/brickbrief"><div class="k">Next</div><div class="n">BrickBrief</div></a>
+  </div>
+</article>
+</main>
+</body>
+</html>

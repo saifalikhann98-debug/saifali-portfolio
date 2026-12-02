@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Orfyx Case Study | Saifali Khan</title>
+<title>Orfyx Case Study: Designing a Two-Sided Fitness Marketplace | Saifali Khan</title>
 <meta name="description" content="Case study: Orfyx, a fitness-pass platform for the UAE and India, with ID-verified gyms, QR entry designed to fail well, and a two-sided product across 80+ screens." />
 <meta name="theme-color" content="#0A0A0A" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230A0A0A'/%3E%3Ctext x='50' y='54' font-family='Arial,Helvetica,sans-serif' font-size='46' font-weight='800' fill='%23FAFAF7' text-anchor='middle' dominant-baseline='middle'%3ESK%3C/text%3E%3C/svg%3E" />
 <!-- Open Graph / social sharing -->
-<meta property="og:type" content="website" />
+<meta property="og:type" content="article" />
 <meta property="og:url" content="https://saifalikhan.vercel.app/work/orfyx" />
 <link rel="canonical" href="https://saifalikhan.vercel.app/work/orfyx" />
 <meta property="og:site_name" content="Saifali Khan" />
@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://saifalikhan.vercel.app/img/05-orfyx-home-find-a-verified-gym-request-a-pas.jpg" />
 <meta property="og:image:width" content="1500" />
 <meta property="og:image:height" content="771" />
-<meta property="og:locale" content="en_AE" />
+<meta property="og:locale" content="en_GB" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Orfyx Case Study" />
 <meta name="twitter:description" content="Case study: Orfyx, a fitness-pass platform for the UAE and India, with ID-verified gyms, QR entry designed to fail well, and a two-sided product across 80+ screens." />
@@ -31,18 +31,26 @@
 </head>
 <body class="page-work">
 
-<a class="skip" href="#case-orfyx">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav>
+<nav aria-label="Primary">
   <a class="brand" href="/">Saifali Khan</a>
-  <div class="nav-r"><span class="m">Dubai, GMT+4</span><a href="/#work">Work</a><a href="/#about">About</a><a href="/resume.pdf" download>CV</a><a href="/#contact">Contact</a></div>
+  <div class="nav-r">
+    <span class="m">Dubai, GMT+4</span>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
+      <a href="/#work">Work</a><a href="/#about">About</a><a href="/#approach">Approach</a><a href="/#contact">Contact</a><a href="/resume.pdf" download data-track="Resume download">Resume</a>
+      <a class="nav-cta" href="mailto:Saifalikhann98@gmail.com" data-track="Contact click">Get in touch</a>
+    </div>
+  </div>
 </nav>
 
+<main id="main" tabindex="-1">
 <article id="case-orfyx" class="case ink" data-canvas data-canvas-auto=".case-title" data-canvas-delay="900">
   <div class="wrap case-hero">
-    <a class="back" href="/"><span class="ar">←</span>&nbsp; Back to all work</a>
+    <a class="back" href="/#work"><span class="ar" aria-hidden="true">←</span>&nbsp; All work</a>
     <div class="case-eyebrow reveal">
-      <span>02 / Built from scratch</span><span><b>2025-26</b></span><span>Product, Mobile, Frontend</span>
+      <span>04 / Independent product</span><span><b>2025-26</b></span><span>Product, Mobile, Frontend</span>
     </div>
     <h1 class="case-title" data-layer="text">Orfyx</h1>
     <p class="case-lede reveal" data-layer="text">A premium fitness-pass platform. Find a verified gym, get a QR pass, and walk straight in. No contracts.</p>
@@ -56,26 +64,38 @@
       <div><div class="k">Markets</div><div class="v">UAE & India</div></div>
       <div><div class="k">Status</div><div class="v">Live</div></div>
     </div>
+    <div class="tags"><span class="tag">Personal project</span><span class="tag tag-live">Live</span><span class="tag">Usage figures not claimed</span></div>
+    <dl class="exec" aria-label="Executive summary">
+      <div class="wide"><dt>Problem</dt><dd>Joining a gym means tours, sales pitches and lock-in contracts; for people who move between cities or want flexibility, the membership model itself is the friction</dd></div>
+      <div class="wide"><dt>Approach</dt><dd>A pass requested in seconds and held as a QR code, at ID-verified gyms, with owner tools small enough to run one-handed at reception</dd></div>
+      <div><dt>Users</dt><dd>Members, gym owners and front-desk staff, plus platform admin</dd></div>
+      <div><dt>Role</dt><dd>Solo: product, design and build</dd></div>
+      <div><dt>Platforms</dt><dd>Member app, owner app (iOS, Android), web</dd></div>
+      <div><dt>Timeline</dt><dd>2025 – 26</dd></div>
+      <div class="wide"><dt>Hardest problem</dt><dd>The QR pass at the door: weak signal, queues, cash payments and wrong venues, designed on both sides</dd></div>
+      <div class="wide"><dt>Verified deliverable</dt><dd>Live product with member app, owner tools and documented design system; 80+ screens</dd></div>
+    </dl>
+    <div class="toc" role="navigation" aria-label="On this page"><span class="eyebrow">On this page</span><a href="#problem">Problem</a><a href="#approach">Approach</a><a href="#states">States</a><a href="#decisions">Decisions</a><a href="#ia">Structure</a><a href="#flow">User flow</a><a href="#build">Outcome</a></div>
   </div>
 
   <div class="wrap">
     <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/05-orfyx-home-find-a-verified-gym-request-a-pas-750.webp 750w, /img/05-orfyx-home-find-a-verified-gym-request-a-pas.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/05-orfyx-home-find-a-verified-gym-request-a-pas.jpg" alt="Orfyx home: find a verified gym, request a pass, and an active pass with QR entry" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Find a verified gym, request a pass, and walk in with a single QR scan.</figcaption></figure>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">The problem</h2>
+  <div class="wrap case-body reveal" id="problem">
+    <h2 data-layer="text" id="problem-h">The problem</h2>
     <div class="bodytext"><p>Getting into a gym is heavier than it should be: tours, sales pitches, contracts, lock-ins. For anyone who moves between cities, or just wants to train without committing for a year, the membership model itself is the friction.</p></div>
   </div>
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">The approach</h2>
+  <div class="wrap case-body reveal" id="approach">
+    <h2 data-layer="text" id="approach-h">The approach</h2>
     <div class="bodytext">
       <p>Orfyx turns it into a pass you request in seconds. Every gym is <em>ID-verified</em> before it goes live; you pick an activity and area, choose a pass (day, week or monthly) and walk in with a <em>single QR scan</em>. No paperwork, no lock-in, switch gyms mid-month.</p>
       <p>On the other side, owners list a gym in about twenty minutes and verify entries with a one-handed scanner at reception. They get discovery and access without replacing their POS.</p>
     </div>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">States &amp; edge cases</h2>
+  <div class="wrap case-body reveal" id="states">
+    <h2 data-layer="text" id="states-h">States &amp; edge cases</h2>
     <div class="bodytext">
       <p>The QR is the moment of truth: a doorway, often with weak signal, sometimes with a queue behind you. So every way it can fail was designed at <em>full fidelity</em>, on both sides of the door, each with one-tap recovery.</p>
       <div class="ux" data-layer>
@@ -108,8 +128,8 @@
     <figure class="shot reveal" data-layer><picture><source type="image/webp" srcset="/img/08-orfyx-checkout-reserve-a-pass-settle-at-the--750.webp 750w, /img/08-orfyx-checkout-reserve-a-pass-settle-at-the-.webp 1500w" sizes="(max-width:1280px) 90vw, 1136px"><img src="/img/08-orfyx-checkout-reserve-a-pass-settle-at-the-.jpg" alt="Orfyx checkout: reserve a pass, settle at the gym, pass activates on validation" loading="lazy" decoding="async" width="1500" height="771"></picture><figcaption>Reserve in seconds, settle at the gym, pass activates on owner validation.</figcaption></figure>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">Design decisions</h2>
+  <div class="wrap case-body reveal" id="decisions">
+    <h2 data-layer="text" id="decisions-h">Design decisions</h2>
     <div class="bodytext">
       <p><em>Verification before volume.</em> Every gym is ID-verified before it goes live instead of open self-serve listings. Slower to grow, but one fake listing breaks the "walk straight in" promise, and the promise is the product.</p>
       <p><em>The pass is the product.</em> No accounts modelled on memberships. Just a pass you request in seconds, held as a QR that's offline-cached and wallet-ready, because the moment of truth is a doorway with weak signal.</p>
@@ -117,8 +137,8 @@
     </div>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">Information architecture</h2>
+  <div class="wrap case-body reveal" id="ia">
+    <h2 data-layer="text" id="ia-h">Information architecture</h2>
     <div class="bodytext">
       <p>A two-sided product, so the IA splits by audience before it splits by feature: <em>80+ screens</em> across two apps and the web. Members get browsing depth; owners get a shallow tree they can operate one-handed at a busy front desk.</p>
       <div class="ux" data-layer>
@@ -147,8 +167,8 @@
     </div>
   </div>
 
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">User flow</h2>
+  <div class="wrap case-body reveal" id="flow">
+    <h2 data-layer="text" id="flow-h">User flow</h2>
     <div class="bodytext">
       <p>Everything serves one loop: <em>discover → buy → enter</em>. The fork is payment: cash is a designed path, not a fallback, so a pass can sit pending until an owner validates it in person.</p>
       <div class="ux" data-layer>
@@ -183,16 +203,11 @@
       </div>
     </div>
   </div>
-  <div class="wrap case-body reveal">
-    <h2 data-layer="text">Outcome</h2>
+  <div class="wrap case-body reveal" id="build">
+    <h2 data-layer="text" id="build-h">Outcome</h2>
     <div class="bodytext">
       <p><em>Shipped.</em> Designed and built end to end (the consumer flow, the owner tools and the digital pass) with native iOS and Android, offline-cached passes and wallet support. Built across Dubai and Bengaluru, live in the UAE and India.</p>
-      <!-- TODO(saif): Status, launch month + current stage. Uncomment to render:
-      <p><em>Status.</em> Launched MONTH YEAR, STAGE.</p>
-      -->
-      <!-- TODO(saif): Measuring: the one metric that decides whether Orfyx works. Uncomment to render:
-      <p><em>Measuring.</em> METRIC.</p>
-      -->
+      <p><em>Not claimed.</em> Numbers of gyms, members, passes sold or payment volumes. They will be added once they are meaningful and verifiable.</p>
     </div>
   </div>
 
@@ -200,10 +215,11 @@
     <a class="livelink" href="/orfyx-design-system" style="margin-top:0">Explore the design system &amp; UI kit →</a>
   </div>
 
-  <div class="case-nav">
-    <a href="/work/mizan"><div class="k">Prev</div><div class="n">Mizan</div></a>
-    <a href="/work/brickbrief"><div class="k">Next</div><div class="n">BrickBrief</div></a>
+  <div class="case-nav" role="navigation" aria-label="More case studies">
+    <a href="/work/brickbrief"><div class="k">Prev</div><div class="n">BrickBrief</div></a>
+    <a href="/work/mizan"><div class="k">Next</div><div class="n">Mizan</div></a>
   </div>
 </article>
+</main>
 </body>
 </html>
