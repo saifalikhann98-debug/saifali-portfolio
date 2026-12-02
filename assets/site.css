@@ -1359,3 +1359,14 @@ main:focus{outline:none}
 .bc-media.bc-cover::after{height:22%}
 .bc-ds .bc-media.bc-cover img{object-position:50% 40%}
 @media(prefers-reduced-motion:reduce){.cover:hover img,.bc:hover .bc-media.bc-cover img{transform:none}}
+
+/* How I work: heading on top, principles as a 2x2 numbered card grid */
+.hiw-head{margin-bottom:var(--s-5)}
+.hiw-head .h-sec{max-width:18ch}
+.pgrid{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);counter-reset:pg}
+.pgrid li{counter-increment:pg;background:var(--bg,#fafaf8);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:var(--s-3);transition:background .3s}
+.pgrid li::before{content:counter(pg,decimal-leading-zero);font:500 .75rem/1 var(--mono);color:var(--g-400);letter-spacing:.08em}
+.pgrid li:hover{background:var(--surface,#fff)}
+.pgrid h3{font-family:var(--display);font-weight:600;font-size:clamp(1.2rem,1.6vw,1.45rem);letter-spacing:-.015em;line-height:1.25;max-width:22ch}
+.pgrid p{font-size:var(--fs-small);line-height:1.6;color:var(--text-muted);margin-top:auto}
+@media(max-width:700px){.pgrid{grid-template-columns:1fr}}
