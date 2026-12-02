@@ -1200,3 +1200,81 @@ main:focus{outline:none}
 @media(prefers-reduced-motion:reduce){.shot:hover img,.layers .ly:hover,.states .s:hover,.flow .step:hover{transform:none}}
 .fnum{top:-.62em;font-size:clamp(5rem,12vw,11rem);-webkit-text-stroke-color:rgba(250,250,247,.1)}
 .fcard{padding-top:clamp(56px,8vw,110px)}
+
+/* ---------------- SELECTED WORK: bento with device mockups ---------------- */
+.bento-work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+.bc{position:relative;display:flex;flex-direction:column;overflow:hidden;border-radius:18px;border:1px solid rgba(250,250,247,.08);
+  background:#111;isolation:isolate;transition:border-color .4s,transform .5s var(--ease)}
+.bc:hover{border-color:rgba(250,250,247,.25);transform:translateY(-4px)}
+.bc-feature{grid-column:1/-1}
+.bc-media{position:relative;height:clamp(220px,24vw,320px);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;perspective:1200px}
+.bc-feature .bc-media{height:clamp(300px,40vw,520px)}
+/* per-project backdrops, quiet so the screens lead */
+.bc-bd .bc-media{background:radial-gradient(120% 90% at 50% 0%,#1D3A66 0%,#0E1B30 45%,#0B0B0C 85%)}
+.bc-ds .bc-media{background:linear-gradient(160deg,#E9ECF4,#C9D2E6)}
+.bc-bb .bc-media{background:linear-gradient(160deg,#F3E7D8,#E2CBB0)}
+.bc-of .bc-media{background:linear-gradient(160deg,#E7E1F7,#C7BCEB)}
+.bc-mz .bc-media{background:linear-gradient(160deg,#E6F2E8,#BFDCC6)}
+.bc-media::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,#111);pointer-events:none}
+.bc-feature .bc-media::after{height:30%}
+/* laptop */
+.mk-laptop{position:relative;width:min(72%,820px);margin-bottom:-2%;transition:transform .6s var(--ease)}
+.mk-screen{border:10px solid #1b1b1d;border-bottom-width:16px;border-radius:14px 14px 0 0;background:#000;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.mk-screen img{width:100%;height:auto;display:block}
+.mk-base{height:14px;margin:0 -7%;background:linear-gradient(#3a3a3d,#1a1a1c);border-radius:0 0 14px 14px}
+/* browser window */
+.mk-browser{position:relative;width:72%;border-radius:10px 10px 0 0;overflow:hidden;background:#fff;
+  box-shadow:0 30px 60px -25px rgba(0,0,0,.55);transform:translateY(14%);transition:transform .6s var(--ease)}
+.mk-bar{display:flex;gap:5px;padding:7px 9px;background:#ECECEA;border-bottom:1px solid #ddd}
+.mk-bar i{width:7px;height:7px;border-radius:50%;background:#c9c9c4}
+.mk-browser img{width:100%;height:auto;display:block}
+.mk-float{position:absolute;right:5%;bottom:-6%;width:44%;transform:translateY(18%) rotate(2deg);z-index:2}
+.bc-feature .mk-float{right:6%;width:30%;bottom:6%}
+.bc:hover .mk-browser{transform:translateY(8%)}
+.bc:hover .mk-float{transform:translateY(6%) rotate(0deg)}
+.bc-media > .mk-browser:first-child:not(.mk-float){margin-right:22%}
+.bc-feature .bc-media > .mk-laptop{margin-right:18%}
+/* design system: three brands fanned */
+.mk-fan{position:relative;width:100%;height:100%}
+.mk-fan .mk-browser{position:absolute;width:52%;bottom:-8%}
+.mk-fan .mk-browser:nth-child(1){left:4%;transform:rotate(-6deg) translateY(10%)}
+.mk-fan .mk-browser:nth-child(2){left:24%;z-index:2;transform:translateY(4%)}
+.mk-fan .mk-browser:nth-child(3){left:44%;transform:rotate(6deg) translateY(12%)}
+.bc:hover .mk-fan .mk-browser:nth-child(1){transform:rotate(-10deg) translate(-6%,6%)}
+.bc:hover .mk-fan .mk-browser:nth-child(3){transform:rotate(10deg) translate(6%,8%)}
+/* body */
+.bc-body{position:relative;padding:clamp(18px,2vw,28px) clamp(18px,2.2vw,30px) clamp(20px,2.2vw,30px);display:flex;flex-direction:column;gap:10px;flex:1}
+.bc-eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font:500 .68rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--g-300)}
+.bc h3{font-family:var(--display);font-weight:700;font-size:clamp(1.3rem,2vw,1.75rem);line-height:1.1;letter-spacing:-.025em;padding-right:56px}
+.bc-feature h3{font-size:clamp(1.8rem,3.6vw,3rem);max-width:18ch}
+.bc h3 a::after{content:"";position:absolute;inset:0;z-index:3}
+.bc-desc{font-size:.95rem;line-height:1.55;color:var(--g-200);max-width:60ch}
+.bc-tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.bc-tags li{font:500 .72rem/1 var(--body);padding:8px 12px;border:1px solid rgba(250,250,247,.22);border-radius:999px;color:var(--g-200)}
+.bc-go{position:absolute;right:clamp(18px,2.2vw,30px);top:clamp(18px,2vw,28px);width:44px;height:44px;border-radius:50%;
+  display:grid;place-items:center;border:1px solid rgba(250,250,247,.5);font-size:1.1rem;transition:background .3s,color .3s,transform .4s var(--ease)}
+.bc-feature .bc-go{width:58px;height:58px;font-size:1.4rem;top:auto;bottom:clamp(20px,2.2vw,30px)}
+.bc:hover .bc-go{background:var(--white);color:var(--black);transform:rotate(45deg)}
+.bc:focus-within{outline:2px solid var(--white);outline-offset:4px}
+@media(max-width:760px){.bento-work{grid-template-columns:1fr}.bc-feature .bc-go{top:clamp(18px,2vw,28px);bottom:auto;width:44px;height:44px}
+  .mk-float{width:50%}.bc-feature .mk-float{width:38%}}
+@media(prefers-reduced-motion:reduce){.bc,.bc:hover,.bc:hover .mk-browser,.bc:hover .mk-float,.bc:hover .mk-fan .mk-browser{transition:none}}
+.bc-feature .bc-media{align-items:center;padding-top:28px}
+.mk-laptop{width:min(60%,720px);margin-bottom:0}
+.bc-feature .mk-float{bottom:10%;right:8%;width:30%}
+.bc-media::after{height:16%}
+.bc-media .mk-browser:not(.mk-float){width:80%;transform:translateY(6%)}
+.bc-media > .mk-browser:first-child:not(.mk-float){margin-right:16%}
+.bc:hover .bc-media .mk-browser:not(.mk-float){transform:translateY(2%)}
+.mk-float{width:46%;bottom:-2%;transform:translateY(10%) rotate(2deg)}
+.mk-fan .mk-browser{width:60% !important}
+.mk-fan .mk-browser:nth-child(1){left:-2%}
+.mk-fan .mk-browser:nth-child(2){left:20%}
+.mk-fan .mk-browser:nth-child(3){left:42%}
+.bc-media .mk-fan .mk-browser{width:58% !important;bottom:auto;top:18%}
+.bc-media .mk-fan .mk-browser:nth-child(1){left:0;transform:rotate(-7deg)}
+.bc-media .mk-fan .mk-browser:nth-child(2){left:21%;transform:translateY(-6%)}
+.bc-media .mk-fan .mk-browser:nth-child(3){left:42%;transform:rotate(7deg)}
+.bc:hover .bc-media .mk-fan .mk-browser:nth-child(1){transform:rotate(-11deg) translateX(-5%)}
+.bc:hover .bc-media .mk-fan .mk-browser:nth-child(2){transform:translateY(-12%)}
+.bc:hover .bc-media .mk-fan .mk-browser:nth-child(3){transform:rotate(11deg) translateX(5%)}
